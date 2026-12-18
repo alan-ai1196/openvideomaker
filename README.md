@@ -1,6 +1,8 @@
-# OpenVideoMaker
+# <img src="assets/brand/OVM-Flow-Smooth-v2.svg" width="320" alt="OpenVideoMaker">
 
-[当前任务 · 本地 Qwen4 Thinking 复测](QWEN4.md) · [首轮结果](RESULTS.md)
+[Qwen4 实测报告](QWEN4-RESULTS.md) · [逐轮数据](qwen4-evidence.json) · [复测约定](QWEN4.md) · [首轮结果](RESULTS.md)
+
+本机 Qwen4 Thinking 在限定菜单中交付了 21/21 份合格口播，11 次检查后明确确认。字幕定位的六对普通脚本和可选 OVM 全部打平。继续暂停扩建平台，下一步验证[人工修改后的版本交接](NEXT.md)。
 
 本地实验，检验两件事。剪掉口播开头后，能否只恢复一个字并交回可改工程？人选定背景、手调切点后，脚本能否只替换一句旁白？
 
@@ -74,6 +76,6 @@ Push-Location "runs/speech A/V1"
 Pop-Location
 ~~~
 
-本地模型评测已切换到 Qwen4 Thinking。原九组复测与新任务分开记录。见[权重核对、运行命令与评测约定](QWEN4.md)。旧模型结果仅供追溯。
+本地模型评测已切换到 Qwen4 Thinking。原九组复测与新任务分开记录。见[权重核对与评测约定](QWEN4.md)和[计时命令与独立复核](QWEN4-RESULTS.md#本地命令)。旧模型结果仅供追溯。
 
 [许可证](LICENSE) · [外部工具说明](THIRD_PARTY_NOTICES.md)

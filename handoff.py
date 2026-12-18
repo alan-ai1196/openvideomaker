@@ -253,6 +253,9 @@ def panel(root, port=0):
                 if self.path == '/':
                     page = Path(__file__).with_name('panel.html').read_text(encoding='utf8')
                     return self.send(page.replace('__TOKEN__', token).encode(), 'text/html; charset=utf-8')
+                if self.path == '/logo.svg':
+                    logo = Path(__file__).parent/'assets'/'brand'/'OVM-Flow-Smooth-v2.svg'
+                    return self.send(logo.read_bytes(), 'image/svg+xml')
                 if self.path == '/state':
                     return self.send(json.dumps(apply(root)).encode())
                 if re.fullmatch('/(first|last|source|[ABC])[.]png', self.path):

@@ -8,7 +8,7 @@
 :root{--paper:#faf7f0;--ink:#211f1c;--muted:#635f58;--primary:#b54b28;--hover:#9c3d20;--card:#fffdf9;--line:#ddd8cf;--neutral:#ebe8e1;--monitor:#191919}
 *{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}
 header,.row,.tools,.spread{display:flex;align-items:center;gap:12px}.spread,header{justify-content:space-between}header{padding:15px 4vw;border-bottom:1px solid var(--line)}
-b.brand{font-size:20px;letter-spacing:-.8px}small,.muted{color:var(--muted);font-size:13px}
+.brand{display:block;width:min(42vw,192px);height:auto}small,.muted{color:var(--muted);font-size:13px}
 button{cursor:pointer;color:var(--ink);background:transparent;font:inherit;padding:7px 13px;border:1px solid var(--line);border-radius:8px}
 button:hover{background:var(--neutral)}.primary{background:var(--primary);color:white;font-weight:600;border-color:transparent}.primary:hover{background:var(--hover)}
 button:disabled{opacity:.5;cursor:default}.link{border:0;padding:5px 6px;font-weight:600}
@@ -34,11 +34,11 @@ input[type=range]{accent-color:var(--ink);width:100%;min-width:60px}.mono{font:1
 #note{min-height:26px;margin-top:12px;overflow-wrap:anywhere}.quote{background:#f2efe9;border-radius:7px;padding:10px;margin:11px 0}
 details{margin-top:12px}summary{cursor:pointer}.info{font-size:13px;color:var(--muted)}#status{font-size:13px}
 .wide{width:100%;margin-top:12px}#hist{padding-left:20px}#voiceBtns{flex-wrap:wrap}#voiceBtns button{font-size:13px}
-@media(max-width:880px){.layout{display:block}aside{margin-top:16px}header>.row>small,.meta{display:none}b.brand{font-size:16px}main{padding:16px 4vw}.row{gap:6px}h1{font-size:22px}.box{padding:15px}.cut{flex-wrap:wrap}.cut input{width:38%}}
+@media(max-width:880px){.layout{display:block}aside{margin-top:16px}header>.row>small,.meta{display:none}main{padding:16px 4vw}.row{gap:6px}h1{font-size:22px}.box{padding:15px}.cut{flex-wrap:wrap}.cut input{width:38%}}
 #frame{white-space:nowrap}#inpoint{flex:1;min-width:42px}
 @media(max-width:450px){.cut{gap:5px}.cut button{padding:3px 6px}#frame{font-size:11px}header button{padding:7px}header{gap:4px}#version{font-size:12px}}
 </style>
-<header><div class="row"><b class="brand">OpenVideoMaker</b><small>本地工作区</small></div>
+<header><div class="row"><img class="brand" src="/logo.svg" width="1182" height="260" alt="OpenVideoMaker"><small>本地工作区</small></div>
 <div class="row"><span id="version" class="mono"></span><button id="refresh">刷新</button><button id="export" class="primary">导出成片</button></div></header>
 <main>
 <div class="spread"><h1>Nova Mini <span class="muted">／ 产品短片</span></h1><small class="meta">3 个镜头　·　15 秒　·　25 fps</small></div>

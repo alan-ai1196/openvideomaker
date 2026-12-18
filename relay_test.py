@@ -171,6 +171,9 @@ def browser_test(root, report):
         for width, height in [(1440, 960), (390, 844)]:
             page.set_viewport_size(dict(width=width, height=height))
             assert page.evaluate('document.body.scrollWidth<=innerWidth')
+            assert page.locator('.brand').evaluate("""img =>
+                img.complete && img.naturalWidth === 1182 && img.naturalHeight === 260 &&
+                Math.abs(img.width * 260 / 1182 - img.height) < 1""")
             page.screenshot(path=str(root.parent/f'panel-{width}.png'), full_page=True)
         report.update(browser=browser.version, actions=trace, errors=errors)
         browser.close()

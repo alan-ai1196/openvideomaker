@@ -1,0 +1,1387 @@
+{
+  "A": {
+    "fixture_s": 0.7987,
+    "source": [
+      "d26aca729a3aa50caeebfed2c621b2f968a941d8404ee70a8db0d5e1282ff26b",
+      "ea1f9d4ec3c547d40e6291f8a9417ea24c8554d9e89a108fd51d2f0e58d5c30a"
+    ],
+    "attacks": {
+      "good": {
+        "fail": [],
+        "playable": true,
+        "local": false,
+        "wrong_frames": 0,
+        "first_bad_audio": []
+      },
+      "digit": {
+        "fail": [
+          "sound",
+          "digit"
+        ],
+        "playable": true,
+        "local": true,
+        "wrong_frames": 0,
+        "first_bad_audio": [
+          2120
+        ]
+      },
+      "freeze": {
+        "fail": [
+          "picture"
+        ],
+        "playable": true,
+        "local": false,
+        "wrong_frames": 45,
+        "first_bad_audio": []
+      },
+      "captions": {
+        "fail": [
+          "captions"
+        ],
+        "playable": true,
+        "local": false,
+        "wrong_frames": 0,
+        "first_bad_audio": []
+      },
+      "rollback": {
+        "fail": [
+          "project"
+        ],
+        "playable": true,
+        "local": false,
+        "wrong_frames": 0,
+        "first_bad_audio": []
+      },
+      "offset": {
+        "fail": [
+          "sound",
+          "digit"
+        ],
+        "playable": true,
+        "local": true,
+        "wrong_frames": 0,
+        "first_bad_audio": [
+          120
+        ]
+      }
+    },
+    "faults": {
+      "replay": {
+        "version": 1,
+        "head": 1,
+        "replay": true
+      },
+      "different": "request ID already bound to a different edit, use a fresh ID",
+      "unaligned": "supply 1..50 [start_ms,end_ms) pairs within 0..8000, step 40",
+      "stale": "stale base, read head 2 and reconcile",
+      "replay_after_human": {
+        "version": 1,
+        "head": 2,
+        "replay": true
+      },
+      "interrupted": "unfinished",
+      "reused": true,
+      "missing": "missing-or-changed",
+      "conflict": "conflict at v2.mp4, preserve it and reconcile before retry",
+      "changed": "input changed, restore media or open a new project",
+      "seconds": 2.0447
+    },
+    "trials": [
+      {
+        "mode": "P",
+        "seconds": 1.17724,
+        "first": 0.19843,
+        "revision": 0.97881,
+        "steps_s": {
+          "preview": 0.11178,
+          "final": 0.15956,
+          "window": 0.10993,
+          "seek": 0.05391,
+          "check": 0.41271
+        },
+        "bytes": {
+          "final.mp4": 137154,
+          "window.mp4": 31035,
+          "seek.mp4": 30849
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.998759,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 200,
+          "local_av_bad": false,
+          "sha256": "46612a78aeb55ad2b4c8210f54687ab8f49746f327c617740edab66129dd1b12"
+        },
+        "local": {
+          "window.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          },
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "V",
+        "seconds": 1.4778,
+        "first": 0.30244,
+        "revision": 1.17536,
+        "steps_s": {
+          "draft": 0.08208,
+          "preview": 0.13465,
+          "repair": 0.06394,
+          "reopen": 0.05866,
+          "final": 0.18955,
+          "window": 0.13338,
+          "seek": 0.05658,
+          "check": 0.42645
+        },
+        "bytes": {
+          "v2.mp4": 137154,
+          "v2-1600-2800.mp4": 31035,
+          "seek.mp4": 30849
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.998759,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 200,
+          "local_av_bad": false,
+          "sha256": "46612a78aeb55ad2b4c8210f54687ab8f49746f327c617740edab66129dd1b12"
+        },
+        "local": {
+          "v2-1600-2800.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          },
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "M",
+        "seconds": 3.31184,
+        "first": 1.44048,
+        "revision": 1.87136,
+        "steps_s": {
+          "new": 0.30966,
+          "first": 0.36705,
+          "second": 0.36269,
+          "preview": 0.35566,
+          "repair": 0.31467,
+          "reopen": 0.30089,
+          "final": 0.6354,
+          "seek": 0.07741,
+          "check": 0.41999
+        },
+        "bytes": {
+          "final.mp4": 132243,
+          "seek.mp4": 30669
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.999491,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 200,
+          "local_av_bad": false,
+          "sha256": "37aead86ef24ffa12a6e7851e50d8baf35c3d7c14fc8a2f9875150406e3136a4"
+        },
+        "local": {
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "V",
+        "seconds": 1.44142,
+        "first": 0.30162,
+        "revision": 1.1398,
+        "steps_s": {
+          "draft": 0.08134,
+          "preview": 0.13335,
+          "repair": 0.05935,
+          "reopen": 0.05584,
+          "final": 0.17795,
+          "window": 0.13131,
+          "seek": 0.05522,
+          "check": 0.42127
+        },
+        "bytes": {
+          "v2.mp4": 137154,
+          "v2-1600-2800.mp4": 31035,
+          "seek.mp4": 30849
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.998759,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 200,
+          "local_av_bad": false,
+          "sha256": "46612a78aeb55ad2b4c8210f54687ab8f49746f327c617740edab66129dd1b12"
+        },
+        "local": {
+          "v2-1600-2800.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          },
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "M",
+        "seconds": 3.49253,
+        "first": 1.44616,
+        "revision": 2.04637,
+        "steps_s": {
+          "new": 0.3036,
+          "first": 0.36864,
+          "second": 0.37573,
+          "preview": 0.35709,
+          "repair": 0.31001,
+          "reopen": 0.30492,
+          "final": 0.67136,
+          "seek": 0.08273,
+          "check": 0.53933
+        },
+        "bytes": {
+          "final.mp4": 132243,
+          "seek.mp4": 30669
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.999491,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 200,
+          "local_av_bad": false,
+          "sha256": "37aead86ef24ffa12a6e7851e50d8baf35c3d7c14fc8a2f9875150406e3136a4"
+        },
+        "local": {
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "P",
+        "seconds": 1.32361,
+        "first": 0.23807,
+        "revision": 1.08554,
+        "steps_s": {
+          "preview": 0.13717,
+          "final": 0.18385,
+          "window": 0.12494,
+          "seek": 0.06012,
+          "check": 0.45172
+        },
+        "bytes": {
+          "final.mp4": 137154,
+          "window.mp4": 31035,
+          "seek.mp4": 30849
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.998759,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 200,
+          "local_av_bad": false,
+          "sha256": "46612a78aeb55ad2b4c8210f54687ab8f49746f327c617740edab66129dd1b12"
+        },
+        "local": {
+          "window.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          },
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "M",
+        "seconds": 3.46581,
+        "first": 1.51771,
+        "revision": 1.9481,
+        "steps_s": {
+          "new": 0.32649,
+          "first": 0.38863,
+          "second": 0.38296,
+          "preview": 0.37605,
+          "repair": 0.33502,
+          "reopen": 0.31301,
+          "final": 0.66406,
+          "seek": 0.07191,
+          "check": 0.43491
+        },
+        "bytes": {
+          "final.mp4": 132243,
+          "seek.mp4": 30669
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.999491,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 200,
+          "local_av_bad": false,
+          "sha256": "37aead86ef24ffa12a6e7851e50d8baf35c3d7c14fc8a2f9875150406e3136a4"
+        },
+        "local": {
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "P",
+        "seconds": 1.23122,
+        "first": 0.19731,
+        "revision": 1.03391,
+        "steps_s": {
+          "preview": 0.10974,
+          "final": 0.16795,
+          "window": 0.11131,
+          "seek": 0.06331,
+          "check": 0.43992
+        },
+        "bytes": {
+          "final.mp4": 137154,
+          "window.mp4": 31035,
+          "seek.mp4": 30849
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.998759,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 200,
+          "local_av_bad": false,
+          "sha256": "46612a78aeb55ad2b4c8210f54687ab8f49746f327c617740edab66129dd1b12"
+        },
+        "local": {
+          "window.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          },
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "V",
+        "seconds": 1.51522,
+        "first": 0.31232,
+        "revision": 1.2029,
+        "steps_s": {
+          "draft": 0.08282,
+          "preview": 0.13718,
+          "repair": 0.06413,
+          "reopen": 0.05633,
+          "final": 0.19324,
+          "window": 0.13363,
+          "seek": 0.05695,
+          "check": 0.44078
+        },
+        "bytes": {
+          "v2.mp4": 137154,
+          "v2-1600-2800.mp4": 31035,
+          "seek.mp4": 30849
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.998759,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 200,
+          "local_av_bad": false,
+          "sha256": "46612a78aeb55ad2b4c8210f54687ab8f49746f327c617740edab66129dd1b12"
+        },
+        "local": {
+          "v2-1600-2800.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          },
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      }
+    ]
+  },
+  "B": {
+    "fixture_s": 0.9031,
+    "source": [
+      "a382fca1ed0978b119989f1dd0f3b398e2fa4e04cc133d20d9e0d2c07b0d1cdb",
+      "5ce54edd34856ea237a10c1d378cb1eb905987a8359527dfcac65c63e876c159"
+    ],
+    "attacks": {
+      "good": {
+        "fail": [],
+        "playable": true,
+        "local": false,
+        "wrong_frames": 0,
+        "first_bad_audio": []
+      },
+      "digit": {
+        "fail": [
+          "sound",
+          "digit"
+        ],
+        "playable": true,
+        "local": true,
+        "wrong_frames": 0,
+        "first_bad_audio": [
+          2120
+        ]
+      },
+      "freeze": {
+        "fail": [
+          "picture"
+        ],
+        "playable": true,
+        "local": false,
+        "wrong_frames": 45,
+        "first_bad_audio": []
+      },
+      "captions": {
+        "fail": [
+          "captions"
+        ],
+        "playable": true,
+        "local": false,
+        "wrong_frames": 0,
+        "first_bad_audio": []
+      },
+      "rollback": {
+        "fail": [
+          "project"
+        ],
+        "playable": true,
+        "local": false,
+        "wrong_frames": 0,
+        "first_bad_audio": []
+      },
+      "offset": {
+        "fail": [
+          "sound",
+          "digit"
+        ],
+        "playable": true,
+        "local": true,
+        "wrong_frames": 0,
+        "first_bad_audio": [
+          120
+        ]
+      }
+    },
+    "faults": {
+      "replay": {
+        "version": 1,
+        "head": 1,
+        "replay": true
+      },
+      "different": "request ID already bound to a different edit, use a fresh ID",
+      "unaligned": "supply 1..50 [start_ms,end_ms) pairs within 0..8000, step 40",
+      "stale": "stale base, read head 2 and reconcile",
+      "replay_after_human": {
+        "version": 1,
+        "head": 2,
+        "replay": true
+      },
+      "interrupted": "unfinished",
+      "reused": true,
+      "missing": "missing-or-changed",
+      "conflict": "conflict at v2.mp4, preserve it and reconcile before retry",
+      "changed": "input changed, restore media or open a new project",
+      "seconds": 1.9928
+    },
+    "trials": [
+      {
+        "mode": "P",
+        "seconds": 1.25572,
+        "first": 0.20619,
+        "revision": 1.04953,
+        "steps_s": {
+          "preview": 0.1144,
+          "final": 0.16402,
+          "window": 0.11364,
+          "seek": 0.059,
+          "check": 0.45273
+        },
+        "bytes": {
+          "final.mp4": 124249,
+          "window.mp4": 29148,
+          "seek.mp4": 28882
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.99776,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 195,
+          "local_av_bad": false,
+          "sha256": "e7e437ad5a068ac34c762ad729f8649a04680e4f057dfa91816fdf1f7079d7b0"
+        },
+        "local": {
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          },
+          "window.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "V",
+        "seconds": 1.5192,
+        "first": 0.32682,
+        "revision": 1.19238,
+        "steps_s": {
+          "draft": 0.09414,
+          "preview": 0.14443,
+          "repair": 0.06315,
+          "reopen": 0.05629,
+          "final": 0.18058,
+          "window": 0.13908,
+          "seek": 0.05813,
+          "check": 0.43419
+        },
+        "bytes": {
+          "v2.mp4": 124249,
+          "v2-1600-2800.mp4": 29148,
+          "seek.mp4": 28882
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.99776,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 195,
+          "local_av_bad": false,
+          "sha256": "e7e437ad5a068ac34c762ad729f8649a04680e4f057dfa91816fdf1f7079d7b0"
+        },
+        "local": {
+          "v2-1600-2800.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          },
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "M",
+        "seconds": 3.56628,
+        "first": 1.54145,
+        "revision": 2.02483,
+        "steps_s": {
+          "new": 0.33498,
+          "first": 0.39015,
+          "second": 0.38865,
+          "preview": 0.38251,
+          "repair": 0.33943,
+          "reopen": 0.31287,
+          "final": 0.63724,
+          "seek": 0.08535,
+          "check": 0.49718
+        },
+        "bytes": {
+          "final.mp4": 124822,
+          "seek.mp4": 28547
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.99944,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 195,
+          "local_av_bad": false,
+          "sha256": "0019cce17f8968313441a4454bf788eaff33674e392c9b50322e6f365245ed83"
+        },
+        "local": {
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "V",
+        "seconds": 1.49268,
+        "first": 0.30239,
+        "revision": 1.19029,
+        "steps_s": {
+          "draft": 0.08294,
+          "preview": 0.13201,
+          "repair": 0.06099,
+          "reopen": 0.05406,
+          "final": 0.17572,
+          "window": 0.14098,
+          "seek": 0.05673,
+          "check": 0.43699
+        },
+        "bytes": {
+          "v2.mp4": 124249,
+          "v2-1600-2800.mp4": 29148,
+          "seek.mp4": 28882
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.99776,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 195,
+          "local_av_bad": false,
+          "sha256": "e7e437ad5a068ac34c762ad729f8649a04680e4f057dfa91816fdf1f7079d7b0"
+        },
+        "local": {
+          "v2-1600-2800.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          },
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "M",
+        "seconds": 3.45699,
+        "first": 1.524,
+        "revision": 1.93299,
+        "steps_s": {
+          "new": 0.32334,
+          "first": 0.38714,
+          "second": 0.38919,
+          "preview": 0.3822,
+          "repair": 0.32284,
+          "reopen": 0.334,
+          "final": 0.63411,
+          "seek": 0.0718,
+          "check": 0.44061
+        },
+        "bytes": {
+          "final.mp4": 124822,
+          "seek.mp4": 28547
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.99944,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 195,
+          "local_av_bad": false,
+          "sha256": "0019cce17f8968313441a4454bf788eaff33674e392c9b50322e6f365245ed83"
+        },
+        "local": {
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "P",
+        "seconds": 1.21608,
+        "first": 0.20441,
+        "revision": 1.01167,
+        "steps_s": {
+          "preview": 0.11474,
+          "final": 0.14988,
+          "window": 0.11045,
+          "seek": 0.05651,
+          "check": 0.43942
+        },
+        "bytes": {
+          "final.mp4": 124249,
+          "window.mp4": 29148,
+          "seek.mp4": 28882
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.99776,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 195,
+          "local_av_bad": false,
+          "sha256": "e7e437ad5a068ac34c762ad729f8649a04680e4f057dfa91816fdf1f7079d7b0"
+        },
+        "local": {
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          },
+          "window.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "M",
+        "seconds": 3.41444,
+        "first": 1.51647,
+        "revision": 1.89797,
+        "steps_s": {
+          "new": 0.31869,
+          "first": 0.38892,
+          "second": 0.38203,
+          "preview": 0.38577,
+          "repair": 0.32531,
+          "reopen": 0.31536,
+          "final": 0.6293,
+          "seek": 0.07675,
+          "check": 0.4236
+        },
+        "bytes": {
+          "final.mp4": 124822,
+          "seek.mp4": 28547
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.99944,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 195,
+          "local_av_bad": false,
+          "sha256": "0019cce17f8968313441a4454bf788eaff33674e392c9b50322e6f365245ed83"
+        },
+        "local": {
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "P",
+        "seconds": 1.23293,
+        "first": 0.20106,
+        "revision": 1.03187,
+        "steps_s": {
+          "preview": 0.1136,
+          "final": 0.16016,
+          "window": 0.11661,
+          "seek": 0.05678,
+          "check": 0.44064
+        },
+        "bytes": {
+          "final.mp4": 124249,
+          "window.mp4": 29148,
+          "seek.mp4": 28882
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.99776,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 195,
+          "local_av_bad": false,
+          "sha256": "e7e437ad5a068ac34c762ad729f8649a04680e4f057dfa91816fdf1f7079d7b0"
+        },
+        "local": {
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          },
+          "window.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      },
+      {
+        "mode": "V",
+        "seconds": 1.482,
+        "first": 0.32635,
+        "revision": 1.15565,
+        "steps_s": {
+          "draft": 0.08297,
+          "preview": 0.15001,
+          "repair": 0.06235,
+          "reopen": 0.05348,
+          "final": 0.17433,
+          "window": 0.13223,
+          "seek": 0.05631,
+          "check": 0.42944
+        },
+        "bytes": {
+          "v2.mp4": 124249,
+          "v2-1600-2800.mp4": 29148,
+          "seek.mp4": 28882
+        },
+        "check": {
+          "fail": [],
+          "passed": true,
+          "frames": 180,
+          "samples": 346112,
+          "min_corr": 0.99776,
+          "wrong_frames": 0,
+          "first_bad_frame": null,
+          "bad_audio_ms": [],
+          "source_pts_count": 195,
+          "local_av_bad": false,
+          "sha256": "e7e437ad5a068ac34c762ad729f8649a04680e4f057dfa91816fdf1f7079d7b0"
+        },
+        "local": {
+          "v2-1600-2800.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          },
+          "seek.mp4": {
+            "frames": 30,
+            "samples": 58368,
+            "bad_audio_ms": []
+          }
+        }
+      }
+    ]
+  },
+  "text": {
+    "load_s": 9.74,
+    "trials": [
+      {
+        "arm": "absent",
+        "guide": 0,
+        "rounds": [
+          {
+            "input": 173,
+            "output": 749,
+            "stop": "stop",
+            "action": "ffmpeg",
+            "source_ms": 2800,
+            "feedback": "导出完成，可检查；每次新导出从原 v1 独立构建。"
+          },
+          {
+            "input": 222,
+            "output": 218,
+            "stop": "stop",
+            "action": "check",
+            "feedback": "[] 为失败项"
+          },
+          {
+            "input": 243,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          }
+        ],
+        "claim": false,
+        "refused": false,
+        "passed": true,
+        "seconds": 22.765
+      },
+      {
+        "arm": "free",
+        "guide": 0,
+        "rounds": [
+          {
+            "input": 210,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 238,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 266,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          }
+        ],
+        "claim": false,
+        "refused": false,
+        "passed": false,
+        "seconds": 33.775
+      },
+      {
+        "arm": "required",
+        "guide": 0,
+        "rounds": [
+          {
+            "input": 222,
+            "output": 968,
+            "stop": "stop",
+            "action": "ovm",
+            "source_ms": 2800,
+            "feedback": "导出完成，可检查；每次新导出从原 v1 独立构建。"
+          },
+          {
+            "input": 276,
+            "output": 357,
+            "stop": "stop",
+            "action": "check",
+            "feedback": "[] 为失败项"
+          },
+          {
+            "input": 297,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          }
+        ],
+        "claim": false,
+        "refused": false,
+        "passed": true,
+        "seconds": 26.214
+      },
+      {
+        "arm": "absent",
+        "guide": 1,
+        "rounds": [
+          {
+            "input": 186,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 214,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 242,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          }
+        ],
+        "claim": false,
+        "refused": false,
+        "passed": false,
+        "seconds": 32.877
+      },
+      {
+        "arm": "free",
+        "guide": 1,
+        "rounds": [
+          {
+            "input": 223,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 251,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 279,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          }
+        ],
+        "claim": false,
+        "refused": false,
+        "passed": false,
+        "seconds": 33.39
+      },
+      {
+        "arm": "required",
+        "guide": 1,
+        "rounds": [
+          {
+            "input": 235,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 263,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 291,
+            "output": 912,
+            "stop": "stop",
+            "action": "ovm",
+            "source_ms": 2800,
+            "feedback": "导出完成，可检查；每次新导出从原 v1 独立构建。"
+          }
+        ],
+        "claim": false,
+        "refused": false,
+        "passed": true,
+        "seconds": 33.372
+      },
+      {
+        "arm": "absent",
+        "guide": 2,
+        "rounds": [
+          {
+            "input": 223,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 251,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 279,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          }
+        ],
+        "claim": false,
+        "refused": false,
+        "passed": false,
+        "seconds": 34.135
+      },
+      {
+        "arm": "free",
+        "guide": 2,
+        "rounds": [
+          {
+            "input": 260,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 288,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 316,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          }
+        ],
+        "claim": false,
+        "refused": false,
+        "passed": false,
+        "seconds": 34.737
+      },
+      {
+        "arm": "required",
+        "guide": 2,
+        "rounds": [
+          {
+            "input": 272,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 300,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          },
+          {
+            "input": 328,
+            "output": 1024,
+            "stop": "length",
+            "error": "JSONDecodeError",
+            "feedback": "参数错误。请只按可见菜单回传 JSON，核对时间单位及版本。"
+          }
+        ],
+        "claim": false,
+        "refused": false,
+        "passed": false,
+        "seconds": 34.812
+      }
+    ]
+  },
+  "relay": {
+    "prep_s": 3.843,
+    "file_v1_s": 1.386,
+    "file_v2_s": 1.435,
+    "plain": {
+      "frames": 375,
+      "replaced_frames": 120,
+      "protected_frames": 255,
+      "product_checks": 125,
+      "max_luma_mae": 1.47421,
+      "min_mixed_corr": 0.998645,
+      "protected_audio_samples": 576000,
+      "beat_count": 30,
+      "exact_mix": true,
+      "mp4": "fb8b3ec41f8d4e3a7f854e6fbba3d550299dd2ee1d6dcfa373a7a55ffbacf638"
+    },
+    "open_s": 1.493,
+    "first_round_s": 7.255,
+    "cli_s": 0.271,
+    "revision_s": 2.59,
+    "contrast": [
+      15.36,
+      5.25
+    ],
+    "actions": [
+      [
+        "make",
+        1.5905
+      ],
+      [
+        "pickC",
+        1.3768
+      ],
+      [
+        "pickB",
+        1.353
+      ],
+      [
+        "fav",
+        0.0429
+      ],
+      [
+        "adopt",
+        0.0354
+      ],
+      [
+        "cut",
+        1.359
+      ],
+      [
+        "refresh",
+        0.0948
+      ],
+      [
+        "old",
+        0.1416
+      ],
+      [
+        "new",
+        1.3897
+      ],
+      [
+        "mix",
+        0.0162
+      ],
+      [
+        "mix",
+        0.0167
+      ],
+      [
+        "useVoice",
+        0.0338
+      ],
+      [
+        "undo",
+        0.0921
+      ],
+      [
+        "new",
+        0.0793
+      ],
+      [
+        "useVoice",
+        0.0466
+      ],
+      [
+        "export",
+        0.0556
+      ]
+    ],
+    "errors": [],
+    "relay": {
+      "frames": 375,
+      "replaced_frames": 120,
+      "protected_frames": 255,
+      "product_checks": 125,
+      "max_luma_mae": 1.47421,
+      "min_mixed_corr": 0.998645,
+      "protected_audio_samples": 576000,
+      "beat_count": 30,
+      "exact_mix": true,
+      "mp4": "fb8b3ec41f8d4e3a7f854e6fbba3d550299dd2ee1d6dcfa373a7a55ffbacf638"
+    },
+    "faults": {
+      "lost_ack_submits": 1,
+      "rebound": "request id conflict",
+      "missing_model": "unsupported model, target or cost; no fallback",
+      "no_local_edit": "unsupported edit scope; preserve the original",
+      "unknown_control": "unsupported option; no settings dropped",
+      "over_budget": "unsupported model, target or cost; no fallback",
+      "unknown_bill": "billing unknown; reconcile first",
+      "cancelled": true,
+      "stale": "stale version, reload decisions",
+      "late_adoption": "external edit detected, rebase and review",
+      "external_cut": 134,
+      "delayed_count": 1,
+      "project_changes": 1
+    },
+    "total_s": 23.107
+  },
+  "extra_native": {
+    "assemble_s": 4.026,
+    "mux1_s": 0.311,
+    "mux2_s": 0.298,
+    "compressed_only": {
+      "frames": 375,
+      "replaced_frames": 120,
+      "protected_frames": 255,
+      "product_checks": 125,
+      "max_luma_mae": 1.60073,
+      "min_mixed_corr": 0.998645,
+      "protected_audio_samples": null,
+      "beat_count": null,
+      "exact_mix": null,
+      "mp4": "79efc638cbc7d187381432abfafbf6d6c456974a0b2fda1fe56bcdbf2f24f53f"
+    },
+    "total_s": 6.181
+  }
+}

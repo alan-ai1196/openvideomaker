@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nova Mini · OpenVideoMaker</title>
+<style>
+:root{--paper:#faf7f0;--ink:#211f1c;--muted:#635f58;--primary:#b54b28;--hover:#9c3d20;--card:#fffdf9;--line:#ddd8cf;--neutral:#ebe8e1;--monitor:#191919}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}
+header,.row,.tools,.spread{display:flex;align-items:center;gap:12px}.spread,header{justify-content:space-between}header{padding:15px 4vw;border-bottom:1px solid var(--line)}
+b.brand{font-size:20px;letter-spacing:-.8px}small,.muted{color:var(--muted);font-size:13px}
+button{cursor:pointer;color:var(--ink);background:transparent;font:inherit;padding:7px 13px;border:1px solid var(--line);border-radius:8px}
+button:hover{background:var(--neutral)}.primary{background:var(--primary);color:white;font-weight:600;border-color:transparent}.primary:hover{background:var(--hover)}
+button:disabled{opacity:.5;cursor:default}.link{border:0;padding:5px 6px;font-weight:600}
+button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+main{max-width:1280px;margin:auto;padding:22px 4vw 40px}
+h1{font-size:26px;letter-spacing:-.6px;margin:0}h2{font-size:18px;margin:0}h3{font-size:14px;margin:0}
+p{margin:6px 0 15px}.layout{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(325px,1fr);gap:23px;margin-top:18px}
+video{display:block;width:100%;aspect-ratio:16/9;background:var(--monitor);border-radius:12px}
+.tools{margin:9px 0 16px;flex-wrap:wrap;gap:6px}.tools button{font-size:13px;padding:5px 10px}
+.track,.box{border-radius:12px;border:1px solid var(--line);padding:18px;background:var(--card)}
+.box+.box{margin-top:14px}.tops{margin-bottom:13px}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{padding:3px;text-align:left;overflow:hidden;display:block;width:100%;border-radius:7px;background:var(--card)}
+.tile img{width:100%;display:block;border-radius:4px;aspect-ratio:16/9;object-fit:cover}
+.tile span{display:block;font-size:12px;white-space:nowrap;padding:4px 2px 2px}
+.selected{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);font-weight:600}
+.chosen{font-size:12px;padding:3px 8px;border-radius:5px;background:var(--neutral);white-space:nowrap}
+.flow{margin:14px 0 0}.flow button{flex:1}.track{padding:14px 16px}.strip{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;margin-top:12px}
+.strip div{height:42px;border-radius:5px;background-size:cover;background-position:center;display:flex;align-items:end;overflow:hidden}
+.strip span{font-size:11px;padding:1px 6px;background:#161616cc;color:white}
+canvas{width:100%;height:34px;display:block;background:#efeee9;border-radius:5px;margin-top:5px}
+input[type=range]{accent-color:var(--ink);width:100%;min-width:60px}.mono{font:13px Consolas,monospace;font-variant-numeric:tabular-nums}
+.cut button{padding:2px 9px}.cut{margin-top:12px;gap:8px}.cut label{white-space:nowrap}
+#note{min-height:26px;margin-top:12px;overflow-wrap:anywhere}.quote{background:#f2efe9;border-radius:7px;padding:10px;margin:11px 0}
+details{margin-top:12px}summary{cursor:pointer}.info{font-size:13px;color:var(--muted)}#status{font-size:13px}
+.wide{width:100%;margin-top:12px}#hist{padding-left:20px}#voiceBtns{flex-wrap:wrap}#voiceBtns button{font-size:13px}
+@media(max-width:880px){.layout{display:block}aside{margin-top:16px}header>.row>small,.meta{display:none}b.brand{font-size:16px}main{padding:16px 4vw}.row{gap:6px}h1{font-size:22px}.box{padding:15px}.cut{flex-wrap:wrap}.cut input{width:38%}}
+#frame{white-space:nowrap}#inpoint{flex:1;min-width:42px}
+@media(max-width:450px){.cut{gap:5px}.cut button{padding:3px 6px}#frame{font-size:11px}header button{padding:7px}header{gap:4px}#version{font-size:12px}}
+</style>
+<header><div class="row"><b class="brand">OpenVideoMaker</b><small>本地工作区</small></div>
+<div class="row"><span id="version" class="mono"></span><button id="refresh">刷新</button><button id="export" class="primary">导出成片</button></div></header>
+<main>
+<div class="spread"><h1>Nova Mini <span class="muted">／ 产品短片</span></h1><small class="meta">3 个镜头　·　15 秒　·　25 fps</small></div>
+<div class="layout"><section>
+<video id="player" playsinline preload="auto" poster="/source.png"></video><audio id="solo" hidden></audio>
+<div class="row" style="margin-top:10px;white-space:nowrap">
+<button class="link" id="play">▶ 播放</button>
+<input type="range" min="0" max="14.96" step=".04" value="6" id="seek" aria-label="定位播放时间">
+<button class="link" id="full">全屏</button></div>
+<div class="tools"><button id="loop">循环镜头 02</button><button id="mix">独听旁白</button><button id="back">回到采用版</button><span class="muted" id="status"></span></div>
+<div class="track">
+<div class="spread"><h3>时间线</h3><span class="mono" id="pos">00.00 / 15.00</span></div>
+<div class="strip"><div style="background-image:url(/first.png)"><span>01　近景</span></div><div class="selected" id="active"><span>02　产品</span></div><div style="background-image:url(/last.png)"><span>03　片尾</span></div></div>
+<canvas id="wave" width="820" height="50" aria-label="采用版旁白波形"></canvas>
+<div class="row cut"><label for="inpoint">背景切入</label><button id="minus" aria-label="前移一帧">−</button><input id="inpoint" type="range" min="125" max="150" step="1"><button id="plus" aria-label="后移一帧">＋</button><span id="frame" class="mono"></span></div>
+</div>
+<div id="note" role="status"></div>
+</section>
+<aside>
+<div class="box">
+<div class="spread tops"><h2>镜头 02 · 换背景</h2><span class="chosen" id="applied"></span></div>
+<p class="muted">只改 05.00–10.00 秒的背景。产品、原声和镜头时长保持不变。</p>
+<div class="tiles" id="choices"></div>
+<div class="row flow"><button id="make">生成 3 版背景</button><button id="fav">收藏</button><button id="adopt">采用</button></div>
+<details class="info"><summary>离线模拟 · $0 · 查看提交内容</summary>
+<p>offline-fixture-v1　使用原镜头和产品遮罩，不改写提示词。读取 3 个预制候选，每次费用上限 $0。不会访问云端或使用账户积分。</p></details>
+</div>
+<div class="box"><div class="spread"><h2>旁白 02</h2><small>06.00–09.00 秒</small></div>
+<div class="quote" id="line"></div>
+<div class="muted">仅调整续航数字。其他台词、音乐和环境声已锁定。</div>
+<button id="offer" class="wide">试听「十八小时」</button>
+<div id="voiceBtns" class="row flow"><button id="old">试听原句</button><button id="new">试听修改</button><button id="useVoice">采用修改</button></div>
+</div>
+<div class="spread" style="margin-top:12px"><small id="jobs"></small><button class="link" id="undo">撤回上次修改</button></div>
+<details><summary>版本记录</summary><ol id="hist" class="info"></ol></details>
+</aside></div>
+</main>
+<script>
+const el=id=>document.getElementById(id), player=el('player'),solo=el('solo')
+let state,view,voice,loop=false,pending=false,isolated=false,seq=0
+const msg=s=>el('note').textContent=s
+async function api(url,body){
+  const response=await fetch(url,body?{method:'POST',headers:{'Content-Type':'application/json','X-Relay':'__TOKEN__'},body:JSON.stringify(body)}:{})
+  if(!response.ok)throw Error(response.status)
+  const value=await response.json()
+  if(value.error)throw Error(value.error)
+  return value
+}
+async function act(op,data={},actor='human'){
+  const res=await api('/act',{id:crypto.randomUUID(),op,actor,base:state.version,...data})
+  state=res.state
+}
+async function perform(fn){
+  if(pending)return
+  pending=true
+  try{await fn()}catch(e){msg('未能完成，请刷新核对。 '+e.message)}finally{pending=false}
+}
+const click=(id,fn)=>el(id).onclick=()=>perform(fn)
+async function show(bg,v,t,play=false){
+  const id=++seq
+  const wasPlaying=!player.paused
+  const target=t??player.currentTime
+  player.pause();solo.pause()
+  view=bg;voice=v
+  el('status').textContent='准备画面…'
+  paint()
+  const r=await fetch('/'+bg+'/'+v+'.mp4')
+  if(!r.ok||!r.headers.get('Content-Type').startsWith('video/'))throw Error('预览不可用')
+  const blob=await r.blob()
+  if(id!==seq)return
+  if(player.src.startsWith('blob:'))URL.revokeObjectURL(player.src)
+  solo.src='/'+v+'.wav'
+  player.src=URL.createObjectURL(blob)
+  await new Promise((ok,no)=>{player.onloadedmetadata=ok;player.onerror=no})
+  player.currentTime=target
+  el('status').textContent=(bg==='source'?'原背景':bg+' 版')+' · '+(v==='revised'?'修改句':'原句')
+  if(wasPlaying||play)await player.play()
+}
+function describe(x){el('frame').textContent=x+' f · '+(x/25).toFixed(2)+'s'}
+function paint(){
+  const pictures=state.jobs.scenes?.received||[], ready=state.jobs.words?.received.length
+  el('version').textContent='v'+state.version
+  el('jobs').textContent=Object.keys(state.jobs).length+' 个模拟任务 · $0'
+  el('active').style.backgroundImage='url(/'+state.bg+'.png)'
+  el('applied').textContent=state.bg==='source'?'原镜头':'已采用 '+state.bg
+  el('choices').replaceChildren()
+  for(const take of pictures){
+    const b=document.createElement('button'),i=document.createElement('img'),caption=document.createElement('span')
+    b.className='tile'+(take.name===view?' selected':'');b.id='pick'+take.name;i.src='/'+take.name+'.png'
+    caption.textContent=take.name+(state.favorites.includes(take.name)?' ★':'')+(state.bg===take.name?' 已用':'')
+    b.append(i,caption);b.onclick=()=>perform(()=>show(take.name,voice,player.currentTime>=5&&player.currentTime<10?player.currentTime:6))
+    el('choices').appendChild(b)
+  }
+  el('make').hidden=pictures.length===3
+  el('fav').hidden=el('adopt').hidden=view==='source'
+  el('fav').textContent=state.favorites.includes(view)?'取消收藏':'收藏'
+  el('adopt').disabled=state.bg===view
+  el('adopt').textContent='采用 '+view
+  el('offer').hidden=!!ready;el('offer').disabled=state.bg==='source'
+  el('voiceBtns').style.display=ready?'flex':'none'
+  el('useVoice').disabled=state.voice==='revised'||voice!=='revised'
+  el('line').textContent='Nova Mini，续航'+(state.voice==='original'?'十二':'十八')+'小时。'
+  for(const id of ['inpoint','minus','plus'])el(id).disabled=state.bg==='source'
+  el('inpoint').value=state.cut;describe(state.cut)
+  el('undo').disabled=!state.decisions.length
+  el('hist').replaceChildren(...state.decisions.map(d=>{const li=document.createElement('li');li.textContent=d.actor+' · '+JSON.stringify(d.after);return li}))
+  drawWave()
+}
+async function drawWave(){
+  const buf=await(await fetch('/'+state.voice+'.wav')).arrayBuffer()
+  const pcm=new Int16Array(buf,44),ctx=el('wave').getContext('2d')
+  ctx.clearRect(0,0,820,50);ctx.fillStyle='#dddcd7';ctx.fillRect(328,0,164,50)
+  ctx.fillStyle='#595852'
+  for(let x=0;x<820;x+=3){let peak=1;for(let k=Math.floor(pcm.length*x/820);k<pcm.length*(x+3)/820&&k<pcm.length;k+=7)peak=Math.max(peak,Math.abs(pcm[k])/650)
+    ctx.fillRect(x,25-peak,2,2*peak)}
+}
+async function propose(job,target,takes){
+  if(!state.jobs[job])await act('request',{job,target,model:'offline-fixture-v1',scope:target==='shot-2'?'background':'speech',cap_usd:0,...(job==='words'?{line:'Nova Mini，续航十八小时。'}:{})})
+  for(const take of takes)await act('receive',{job,take},'fixture')
+}
+async function current(t){await show(state.bg,state.voice,t)}
+async function refresh(){state=await api('/state');await current(6);msg('离线模拟。点选候选只会预览，采用后才写入时间线。')}
+click('make',async()=>{await propose('scenes','shot-2',['A','B','C']);await show('A',voice,6)})
+click('adopt',async()=>{await act('adopt',{job:'scenes',take:view});paint();msg('已保存背景 '+view+'，原声保留。')})
+click('fav',async()=>{await act('favorite',{job:'scenes',take:view});paint()})
+click('offer',async()=>{await propose('words','line-2',['revised']);await show(state.bg,'revised',6,true)})
+click('new',()=>show(state.bg,'revised',6,true))
+click('old',()=>show(state.bg,'original',6,true))
+click('useVoice',async()=>{await act('adopt',{job:'words',take:'revised'});paint();msg('已更新旁白 02。')})
+click('refresh',refresh)
+click('undo',async()=>{await act('undo');await current(6);msg('已撤回，保留候选和版本记录。')})
+click('back',()=>current())
+click('export',async()=>{msg('正在导出已采用版本…');const x=await api('/export',{});msg('已导出 v'+x.version+' · '+x.folder+'/review.mp4　待独立复核')})
+async function trim(frame){await act('trim',{frame});await current(5);msg('切点已保存，镜头总时长不变。')}
+el('inpoint').oninput=e=>describe(+e.target.value)
+el('inpoint').onchange=e=>perform(()=>trim(+e.target.value))
+click('minus',()=>trim(Math.max(125,state.cut-1)))
+click('plus',()=>trim(Math.min(150,state.cut+1)))
+click('loop',async()=>{loop=!loop;el('loop').textContent=loop?'停止循环':'循环镜头 02';if(loop){player.currentTime=5;await player.play()}})
+function sync(){if(!isolated)return;solo.currentTime=player.currentTime;if(!player.paused)solo.play().catch(()=>{})}
+player.onpause=()=>{solo.pause();el('play').textContent='▶ 播放'}
+player.onplay=()=>{sync();el('play').textContent='Ⅱ 暂停'}
+player.onseeked=sync
+player.ontimeupdate=()=>{if(loop&&player.currentTime>=10)player.currentTime=5;el('pos').textContent=player.currentTime.toFixed(2)+' / 15.00';el('seek').value=player.currentTime}
+click('play',()=>player.paused?player.play():player.pause())
+player.onclick=()=>el('play').click()
+el('seek').oninput=e=>player.currentTime=+e.target.value
+click('full',()=>player.requestFullscreen())
+document.onfullscreenchange=()=>player.controls=!!document.fullscreenElement
+click('mix',()=>{isolated=!isolated;player.muted=isolated;solo.pause();sync();el('mix').textContent=isolated?'返回混音':'独听旁白'})
+perform(refresh)
+</script></html>

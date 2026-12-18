@@ -1,5 +1,7 @@
 # OpenVideoMaker
 
+[当前任务 · 本地 Qwen4 Thinking 复测](QWEN4.md) · [首轮结果](RESULTS.md)
+
 本地实验，检验两件事。剪掉口播开头后，能否只恢复一个字并交回可改工程？人选定背景、手调切点后，脚本能否只替换一句旁白？
 
 [结果与停止决定](RESULTS.md) · [研究证据](RESEARCH.md) · [研发计划](PLAN.md) · [预注册评测](EVAL.md) · [交接约束](docs/reboot/GENERATION.md)
@@ -72,10 +74,6 @@ Push-Location "runs/speech A/V1"
 Pop-Location
 ~~~
 
-额外本地模型探针仅在本机已有兼容 llama-server 和 Inkling-2-Mini-Q4_K_M.gguf 且设备空闲时运行。传入本地可执行文件和本地权重路径，不用 API 密钥。探针临时启动离线回环服务，只允许菜单里的数据动作，不执行模型给出的代码。结果只用于诊断。
-
-~~~powershell
-& $py probe.py $localServerPath $localGgufPath "runs/speech A/original media" "runs/text test"
-~~~
+本地模型评测已切换到 Qwen4 Thinking。原九组复测与新任务分开记录。见[权重核对、运行命令与评测约定](QWEN4.md)。旧模型结果仅供追溯。
 
 [许可证](LICENSE) · [外部工具说明](THIRD_PARTY_NOTICES.md)

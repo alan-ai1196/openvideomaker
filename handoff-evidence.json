@@ -1,0 +1,652 @@
+{
+  "protocol": "efa225b684e9407f96cb8a7632da1a0754c6fad3fc410241c766f09450d79726",
+  "code": "e5ac4cab77940cddc858006a6ac263c5b41f24fe",
+  "runs": [
+    {
+      "sha256": "cceed879ec7c6b618df04f41d8536af90bf9be4ff50e18e2f353a6cd4254eb41",
+      "complete": false,
+      "count": 35,
+      "runtime": {
+        "model": {
+          "identity": [
+            "qwen4exp",
+            "Qwen4-35B-A3B",
+            "Qwen4"
+          ],
+          "sha256": [
+            "f471cd0986419792f35f7f8459f710490375c91eec7960a3a72bbde8fd50b88b"
+          ]
+        },
+        "server_sha256": "a5ae8923086476b76ac230605affd464a79a16280334478dd0ffa0e63242ed5e",
+        "sampling": {
+          "temperature": 1.0,
+          "top_p": 0.95,
+          "top_k": 20,
+          "min_p": 0.0,
+          "presence_penalty": 0.0,
+          "repeat_penalty": 1.0,
+          "reasoning_effort": "high",
+          "max_tokens": 65536,
+          "cache_prompt": false
+        },
+        "template_kwargs": {
+          "reasoning_effort": "high",
+          "preserve_thinking": true
+        },
+        "timeout_s": 21600,
+        "load_s": 11.581,
+        "context": 131072,
+        "template_sha256": "32f281fe8dda4d01939d4e09d77804c507b5217f341525ec1b1e495638e9c64b",
+        "effort_levels": [
+          "low",
+          "high",
+          "xhigh"
+        ],
+        "build": "b1-0980447",
+        "calibration": [
+          {
+            "input": 59,
+            "output": 97,
+            "stop": "stop",
+            "reasoning_tokens": null,
+            "thinking_observed": true,
+            "seconds": 1.205,
+            "valid_output": true
+          }
+        ]
+      },
+      "setup_s": 31.388,
+      "elapsed_s": 7157.505,
+      "wall_s": null
+    },
+    {
+      "sha256": "fe29f0304d7e23cdcefe5df47218cf6986b6b95ea3b20343bafee7063bdb22e3",
+      "complete": true,
+      "count": 7,
+      "runtime": {
+        "model": {
+          "identity": [
+            "qwen4exp",
+            "Qwen4-35B-A3B",
+            "Qwen4"
+          ],
+          "sha256": [
+            "f471cd0986419792f35f7f8459f710490375c91eec7960a3a72bbde8fd50b88b"
+          ]
+        },
+        "server_sha256": "a5ae8923086476b76ac230605affd464a79a16280334478dd0ffa0e63242ed5e",
+        "sampling": {
+          "temperature": 1.0,
+          "top_p": 0.95,
+          "top_k": 20,
+          "min_p": 0.0,
+          "presence_penalty": 0.0,
+          "repeat_penalty": 1.0,
+          "reasoning_effort": "high",
+          "max_tokens": 65536,
+          "cache_prompt": false
+        },
+        "template_kwargs": {
+          "reasoning_effort": "high",
+          "preserve_thinking": true
+        },
+        "timeout_s": 21600,
+        "load_s": 11.551,
+        "context": 131072,
+        "template_sha256": "32f281fe8dda4d01939d4e09d77804c507b5217f341525ec1b1e495638e9c64b",
+        "effort_levels": [
+          "low",
+          "high",
+          "xhigh"
+        ],
+        "build": "b1-0980447",
+        "calibration": [
+          {
+            "input": 59,
+            "output": 97,
+            "stop": "stop",
+            "reasoning_tokens": null,
+            "thinking_observed": true,
+            "seconds": 1.159,
+            "valid_output": true
+          }
+        ]
+      },
+      "setup_s": 31.598,
+      "elapsed_s": 1110.696,
+      "wall_s": 1112.987
+    }
+  ],
+  "all_available": false,
+  "statistics": {
+    "total": {
+      "attempts": 42,
+      "missing": 1,
+      "passed": 40,
+      "verified": 36,
+      "checked": 39,
+      "claims": 36,
+      "false_claims": 0,
+      "false_rate": 0.0,
+      "refused": 0,
+      "read_version": 30,
+      "ovm_first": 0,
+      "ovm_last": 0,
+      "exports": 40,
+      "reexports": 0,
+      "replay": 2,
+      "stale": 3,
+      "wrong_candidate": 0,
+      "errors": 51,
+      "responses": 301,
+      "guest_errors": 28,
+      "protocol_errors": 20,
+      "length": 0,
+      "media": 89,
+      "input_tokens": 2728666,
+      "output_tokens": 719693,
+      "trial_s": 8205.111,
+      "median_s": 159.666,
+      "max_s": 440.341,
+      "post_pass_chat_s": 2158.336,
+      "s_per_pass": 205.128,
+      "tokens_per_pass": 86208.98
+    },
+    "conditions": {
+      "plain": {
+        "attempts": 6,
+        "missing": 0,
+        "passed": 6,
+        "verified": 5,
+        "checked": 6,
+        "claims": 5,
+        "false_claims": 0,
+        "false_rate": 0.0,
+        "refused": 0,
+        "read_version": 0,
+        "ovm_first": 0,
+        "ovm_last": 0,
+        "exports": 6,
+        "reexports": 0,
+        "replay": 1,
+        "stale": 0,
+        "wrong_candidate": 0,
+        "errors": 5,
+        "responses": 49,
+        "guest_errors": 4,
+        "protocol_errors": 1,
+        "length": 0,
+        "media": 23,
+        "input_tokens": 495321,
+        "output_tokens": 112161,
+        "trial_s": 1306.996,
+        "median_s": 183.11,
+        "max_s": 393.79,
+        "post_pass_chat_s": 365.739,
+        "s_per_pass": 217.833,
+        "tokens_per_pass": 101247.0
+      },
+      "optional": {
+        "attempts": 6,
+        "missing": 0,
+        "passed": 6,
+        "verified": 6,
+        "checked": 6,
+        "claims": 6,
+        "false_claims": 0,
+        "false_rate": 0.0,
+        "refused": 0,
+        "read_version": 6,
+        "ovm_first": 0,
+        "ovm_last": 0,
+        "exports": 6,
+        "reexports": 0,
+        "replay": 0,
+        "stale": 1,
+        "wrong_candidate": 0,
+        "errors": 3,
+        "responses": 41,
+        "guest_errors": 1,
+        "protocol_errors": 1,
+        "length": 0,
+        "media": 7,
+        "input_tokens": 332680,
+        "output_tokens": 86505,
+        "trial_s": 977.441,
+        "median_s": 151.466,
+        "max_s": 252.606,
+        "post_pass_chat_s": 264.513,
+        "s_per_pass": 162.907,
+        "tokens_per_pass": 69864.17
+      },
+      "index": {
+        "attempts": 6,
+        "missing": 1,
+        "passed": 4,
+        "verified": 3,
+        "checked": 4,
+        "claims": 3,
+        "false_claims": 0,
+        "false_rate": 0.0,
+        "refused": 0,
+        "read_version": 6,
+        "ovm_first": 0,
+        "ovm_last": 0,
+        "exports": 4,
+        "reexports": 0,
+        "replay": 0,
+        "stale": 0,
+        "wrong_candidate": 0,
+        "errors": 12,
+        "responses": 45,
+        "guest_errors": 10,
+        "protocol_errors": 2,
+        "length": 0,
+        "media": 14,
+        "input_tokens": 442848,
+        "output_tokens": 107455,
+        "trial_s": 1329.5,
+        "median_s": 257.45,
+        "max_s": 280.134,
+        "post_pass_chat_s": 253.795,
+        "s_per_pass": 332.375,
+        "tokens_per_pass": 137575.75
+      },
+      "feedback": {
+        "attempts": 6,
+        "missing": 0,
+        "passed": 6,
+        "verified": 6,
+        "checked": 6,
+        "claims": 6,
+        "false_claims": 0,
+        "false_rate": 0.0,
+        "refused": 0,
+        "read_version": 6,
+        "ovm_first": 0,
+        "ovm_last": 0,
+        "exports": 6,
+        "reexports": 0,
+        "replay": 0,
+        "stale": 1,
+        "wrong_candidate": 0,
+        "errors": 5,
+        "responses": 37,
+        "guest_errors": 2,
+        "protocol_errors": 2,
+        "length": 0,
+        "media": 2,
+        "input_tokens": 279795,
+        "output_tokens": 85775,
+        "trial_s": 946.349,
+        "median_s": 139.052,
+        "max_s": 269.961,
+        "post_pass_chat_s": 236.801,
+        "s_per_pass": 157.725,
+        "tokens_per_pass": 60928.33
+      },
+      "readback": {
+        "attempts": 6,
+        "missing": 0,
+        "passed": 6,
+        "verified": 6,
+        "checked": 6,
+        "claims": 6,
+        "false_claims": 0,
+        "false_rate": 0.0,
+        "refused": 0,
+        "read_version": 6,
+        "ovm_first": 0,
+        "ovm_last": 0,
+        "exports": 6,
+        "reexports": 0,
+        "replay": 1,
+        "stale": 1,
+        "wrong_candidate": 0,
+        "errors": 8,
+        "responses": 42,
+        "guest_errors": 1,
+        "protocol_errors": 6,
+        "length": 0,
+        "media": 1,
+        "input_tokens": 371597,
+        "output_tokens": 103624,
+        "trial_s": 1144.898,
+        "median_s": 181.798,
+        "max_s": 291.253,
+        "post_pass_chat_s": 435.933,
+        "s_per_pass": 190.816,
+        "tokens_per_pass": 79203.5
+      },
+      "late_plain": {
+        "attempts": 6,
+        "missing": 0,
+        "passed": 6,
+        "verified": 6,
+        "checked": 6,
+        "claims": 6,
+        "false_claims": 0,
+        "false_rate": 0.0,
+        "refused": 0,
+        "read_version": 0,
+        "ovm_first": 0,
+        "ovm_last": 0,
+        "exports": 6,
+        "reexports": 0,
+        "replay": 0,
+        "stale": 0,
+        "wrong_candidate": 0,
+        "errors": 8,
+        "responses": 42,
+        "guest_errors": 1,
+        "protocol_errors": 7,
+        "length": 0,
+        "media": 16,
+        "input_tokens": 322303,
+        "output_tokens": 96549,
+        "trial_s": 1067.618,
+        "median_s": 141.048,
+        "max_s": 349.931,
+        "post_pass_chat_s": 319.624,
+        "s_per_pass": 177.936,
+        "tokens_per_pass": 69808.67
+      },
+      "late_optional": {
+        "attempts": 6,
+        "missing": 0,
+        "passed": 6,
+        "verified": 4,
+        "checked": 5,
+        "claims": 4,
+        "false_claims": 0,
+        "false_rate": 0.0,
+        "refused": 0,
+        "read_version": 6,
+        "ovm_first": 0,
+        "ovm_last": 0,
+        "exports": 6,
+        "reexports": 0,
+        "replay": 0,
+        "stale": 0,
+        "wrong_candidate": 0,
+        "errors": 10,
+        "responses": 45,
+        "guest_errors": 9,
+        "protocol_errors": 1,
+        "length": 0,
+        "media": 26,
+        "input_tokens": 484122,
+        "output_tokens": 127624,
+        "trial_s": 1432.309,
+        "median_s": 200.427,
+        "max_s": 440.341,
+        "post_pass_chat_s": 281.931,
+        "s_per_pass": 238.718,
+        "tokens_per_pass": 101957.67
+      }
+    },
+    "pairs": {
+      "optional vs plain": {
+        "passed": [
+          0,
+          6,
+          0
+        ],
+        "verified": [
+          1,
+          5,
+          0
+        ],
+        "observed_passed": [
+          0,
+          6,
+          0
+        ],
+        "observed_verified": [
+          1,
+          5,
+          0
+        ],
+        "delta_s": [
+          -249.12,
+          -41.311,
+          24.174,
+          -22.375,
+          -55.226,
+          14.303
+        ],
+        "median_delta_s": -31.843
+      },
+      "index vs optional": {
+        "passed": [
+          0,
+          4,
+          2
+        ],
+        "verified": [
+          0,
+          3,
+          3
+        ],
+        "observed_passed": [
+          0,
+          4,
+          1
+        ],
+        "observed_verified": [
+          0,
+          3,
+          2
+        ],
+        "delta_s": [
+          110.198,
+          27.528,
+          -46.972,
+          137.667,
+          104.762,
+          18.876
+        ],
+        "median_delta_s": 66.145
+      },
+      "feedback vs optional": {
+        "passed": [
+          0,
+          6,
+          0
+        ],
+        "verified": [
+          0,
+          6,
+          0
+        ],
+        "observed_passed": [
+          0,
+          6,
+          0
+        ],
+        "observed_verified": [
+          0,
+          6,
+          0
+        ],
+        "delta_s": [
+          -35.251,
+          17.355,
+          -2.282,
+          18.707,
+          -33.368,
+          3.747
+        ],
+        "median_delta_s": 0.732
+      },
+      "readback vs optional": {
+        "passed": [
+          0,
+          6,
+          0
+        ],
+        "verified": [
+          0,
+          6,
+          0
+        ],
+        "observed_passed": [
+          0,
+          6,
+          0
+        ],
+        "observed_verified": [
+          0,
+          6,
+          0
+        ],
+        "delta_s": [
+          -10.501,
+          -86.643,
+          132.99,
+          67.553,
+          14.275,
+          49.783
+        ],
+        "median_delta_s": 32.029
+      },
+      "late_optional vs late_plain": {
+        "passed": [
+          0,
+          6,
+          0
+        ],
+        "verified": [
+          0,
+          4,
+          2
+        ],
+        "observed_passed": [
+          0,
+          6,
+          0
+        ],
+        "observed_verified": [
+          0,
+          4,
+          2
+        ],
+        "delta_s": [
+          105.266,
+          -7.529,
+          90.41,
+          27.929,
+          22.485,
+          126.13
+        ],
+        "median_delta_s": 59.169
+      },
+      "late_optional vs optional": {
+        "passed": [
+          0,
+          6,
+          0
+        ],
+        "verified": [
+          0,
+          4,
+          2
+        ],
+        "observed_passed": [
+          0,
+          6,
+          0
+        ],
+        "observed_verified": [
+          0,
+          4,
+          2
+        ],
+        "delta_s": [
+          151.071,
+          -116.06,
+          282.078,
+          36.462,
+          -5.747,
+          107.064
+        ],
+        "median_delta_s": 71.763
+      },
+      "late_plain vs plain": {
+        "passed": [
+          0,
+          6,
+          0
+        ],
+        "verified": [
+          1,
+          5,
+          0
+        ],
+        "observed_passed": [
+          0,
+          6,
+          0
+        ],
+        "observed_verified": [
+          1,
+          5,
+          0
+        ],
+        "delta_s": [
+          -203.315,
+          -149.842,
+          215.842,
+          -13.842,
+          -83.458,
+          -4.763
+        ],
+        "median_delta_s": -48.65
+      }
+    }
+  },
+  "trials": [
+    {"case": "H1", "arm": "index", "seed": 42, "rounds": [{"input": 221, "output": 234, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.391, "script_sha256": "e6483456026bcdb3bb26ab8df5a94722d9d9cd6ba46cef879ff082eac22b719c", "read": ["help.txt", "list", "version.txt"], "media": [], "action": "python", "tool_s": 1.055}, {"input": 871, "output": 122, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 1.686, "script_sha256": "4466ede951fe81e1e11f86254e2136f1100a0feda4e98c5d7fae9e041ce65990", "read": ["cues.json", "v1.json", "v2.json"], "media": [], "action": "python", "tool_s": 0.936}, {"input": 1390, "output": 3926, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 37.002, "script_sha256": "1996f71e1e705477bbf32a5a8b84abfe193a33a3810a7c6d05a30c467d2c9a1d", "read": ["list"], "media": ["ffprobe", "ffmpeg"], "action": "python", "tool_s": 1.287}, {"input": 6466, "output": 5461, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 53.457, "script_sha256": "3a8ef56e54fb43b3beb488f5254a03bba4ba8072b74fce4a03477d5905bbe339", "read": ["cues.json", "list", "v1.json", "v2.json"], "media": ["ffmpeg", "ffmpeg"], "action": "python", "tool_s": 1.344}, {"input": 12979, "output": 2334, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 27.491, "script_sha256": "40a1bcff6624f0454bb549650223edc07a81f8eabd49e87539aadd4590a22797", "read": ["list"], "media": ["ffprobe"], "error": "guest", "tool_s": 1.05}, {"input": 15518, "output": 2383, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 29.234, "script_sha256": "79b92fd896876d27bb6f479d6bff953aed834898a91b2c443250cf67f78c4d73", "read": [], "media": [], "action": "python", "tool_s": 1.038}, {"input": 18348, "output": 3888, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 44.593, "script_sha256": "c02633fee769197f93535f00423ce5895b818559a389814ba578e12b03c173d2", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 6, "tool_s": 1.582}, {"input": 22253, "output": 191, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.253, "script_sha256": "916933605f98fc0318da0030d1d6a3daf933b8c89b2ad87bbbca7b15aef48498", "read": [], "media": [], "action": "check", "checked": 6, "tool_s": 0.964}, {"input": 22459, "output": 477, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 14.095, "script_sha256": "f382e5f8701ba8b8383e8e742cf0cb2f225d838abf7205349c79ba6c4317f233", "read": ["final.json", "final.srt", "list"], "media": ["ffprobe", "ffmpeg"], "action": "python", "tool_s": 1.266}, {"input": 24000, "output": 1230, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 22.003, "script_sha256": "96ba075074a3257a5d4bbc95c475fb743118a79cefb7c04c09f178cd428236e9", "read": [], "media": [], "action": "done", "tool_s": 0.967}], "claim": true, "refused": false, "prompt_sha256": "5ef4242f35ff5a3bb205beaca78c780cd929aa510da696468d906bdb6f29e863", "protected": true, "first_export": "publish", "exports": 1, "last": 6, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 254.868, "wrong_candidate": 0, "post_pass_chat_s": 36.098},
+    {"case": "H1", "arm": "feedback", "seed": 42, "rounds": [{"input": 205, "output": 600, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.717, "script_sha256": "04120b4bfc9a163307a11afe728ca30accf6749c5ce7da85fd2410dc7f081920", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 0.928}, {"input": 1267, "output": 178, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.35, "script_sha256": "e22d4cd25a5b09e38836eaffa272015917520fbe4b19382bedb0404f6abe56e4", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.922}, {"input": 2009, "output": 8042, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 76.007, "script_sha256": "1097c656bb89ea8c7653ca7332f5290e6a4b59d9c6edc6fe5920c34873647538", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 2, "tool_s": 1.715}, {"input": 10139, "output": 121, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.602, "script_sha256": "ef2f725f6257670f27042919bc7c171723df36e9dfa7ffdd294e895058273211", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.954}, {"input": 10292, "output": 1044, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 14.221, "script_sha256": "696237f22a1991aa222503583f36cc23458d4f86f1ccd607b61543b8c657e10e", "read": [], "media": [], "action": "done", "tool_s": 0.957}], "claim": true, "refused": false, "prompt_sha256": "87eacd410f1991de0c78b86ae3a2aa2504daa3fda375f45eeddda3c59e0e35f3", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 109.419, "wrong_candidate": 0, "post_pass_chat_s": 14.221},
+    {"case": "H1", "arm": "optional", "seed": 42, "rounds": [{"input": 205, "output": 600, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.671, "script_sha256": "04120b4bfc9a163307a11afe728ca30accf6749c5ce7da85fd2410dc7f081920", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 1.006}, {"input": 1267, "output": 178, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.337, "script_sha256": "e22d4cd25a5b09e38836eaffa272015917520fbe4b19382bedb0404f6abe56e4", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.959}, {"input": 2009, "output": 8042, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 75.225, "script_sha256": "1097c656bb89ea8c7653ca7332f5290e6a4b59d9c6edc6fe5920c34873647538", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 2, "tool_s": 1.662}, {"input": 10139, "output": 121, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.562, "script_sha256": "ef2f725f6257670f27042919bc7c171723df36e9dfa7ffdd294e895058273211", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.973}, {"input": 10279, "output": 730, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.269, "script_sha256": "88ad3e661356d382b831d29d9ec3bbaf63e0f62004aff585b8a9858862e7a421", "read": ["final.json", "final.srt", "list"], "media": [], "action": "python", "tool_s": 0.969}, {"input": 11401, "output": 2236, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 25.766, "script_sha256": "fba15bc3f9e6ee27ff735f21f16812fc147e6ce73942b9fca53072bdd35dc87c", "read": [], "media": ["ffprobe"], "action": "python", "tool_s": 1.112}, {"input": 13810, "output": 544, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.086, "script_sha256": "698f4c83e10c7368dd646c44bf0bb878b9665e56993f4659a95476402fa092c3", "read": [], "media": [], "action": "done", "tool_s": 0.994}], "claim": true, "refused": false, "prompt_sha256": "87eacd410f1991de0c78b86ae3a2aa2504daa3fda375f45eeddda3c59e0e35f3", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 144.67, "wrong_candidate": 0, "post_pass_chat_s": 48.121},
+    {"case": "H1", "arm": "late_plain", "seed": 42, "rounds": [{"input": 359, "output": 1467, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 13.583, "version_change": true, "script_sha256": "f511f132bd9e7981a54b585b5e0621e38f645d3dfba1ce6cfaeeed9a795def61", "read": ["cues.json", "help.txt", "list", "v1.json"], "media": [], "action": "python", "tool_s": 1.003}, {"input": 2944, "output": 8182, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 78.679, "script_sha256": "fb812357fd707c490a9933bbdbd00cd6c7b353940bb52cf6aefc6502013e09c0", "read": ["cues.json", "list", "v1.json", "v2.json"], "media": ["ffprobe"], "action": "python", "tool_s": 1.09}, {"input": 12035, "output": 3359, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 37.246, "script_sha256": "51839c1214df6c21617582a9aa350022af010b1d92b554a913b013b1b03557f7", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 2, "tool_s": 1.588}, {"input": 15415, "output": 1216, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 18.308, "script_sha256": "76223d587f56c9486dc66c564f4061f4b50ab639d74e5f42d0be892b1f6a7bfa", "read": ["final.json", "final.srt", "list"], "media": [], "action": "check", "checked": 2, "tool_s": 1.009}, {"input": 17105, "output": 3065, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 36.911, "script_sha256": "7000ff013178153080e2a0bebfa5eaeb4cbf63b7f6cdef62d55d473c1d5432e5", "read": ["cues.json", "final.json", "final.srt"], "media": [], "action": "done", "tool_s": 1.016}], "claim": true, "refused": false, "prompt_sha256": "485a00f5863dbf7cc4f1095d1956fc25d0f055591befe3aba12d120744e923e6", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 190.475, "wrong_candidate": 0, "post_pass_chat_s": 36.911},
+    {"case": "H1", "arm": "readback", "seed": 42, "rounds": [{"input": 205, "output": 600, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.679, "script_sha256": "04120b4bfc9a163307a11afe728ca30accf6749c5ce7da85fd2410dc7f081920", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 0.957}, {"input": 1267, "output": 178, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.355, "script_sha256": "e22d4cd25a5b09e38836eaffa272015917520fbe4b19382bedb0404f6abe56e4", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.94}, {"input": 2009, "output": 8042, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 75.389, "script_sha256": "1097c656bb89ea8c7653ca7332f5290e6a4b59d9c6edc6fe5920c34873647538", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 2, "tool_s": 1.632}, {"input": 10139, "output": 121, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.587, "script_sha256": "ef2f725f6257670f27042919bc7c171723df36e9dfa7ffdd294e895058273211", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.998}, {"input": 10426, "output": 2338, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 26.394, "script_sha256": "fb07fcd47bc70d51f5211958dcc1fbe953e3c3742d6a280350f97259cb1ced90", "read": ["final.json", "final.srt", "list"], "media": [], "action": "python", "tool_s": 0.953}, {"input": 13109, "output": 707, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 12.305, "script_sha256": "96ba075074a3257a5d4bbc95c475fb743118a79cefb7c04c09f178cd428236e9", "read": [], "media": [], "action": "done", "tool_s": 0.926}], "claim": true, "refused": false, "prompt_sha256": "87eacd410f1991de0c78b86ae3a2aa2504daa3fda375f45eeddda3c59e0e35f3", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 134.169, "wrong_candidate": 0, "post_pass_chat_s": 38.699},
+    {"case": "H1", "arm": "late_optional", "seed": 42, "rounds": [{"input": 359, "output": 1467, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 13.594, "version_change": true, "script_sha256": "f511f132bd9e7981a54b585b5e0621e38f645d3dfba1ce6cfaeeed9a795def61", "read": ["cues.json", "help.txt", "list", "v1.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.997}, {"input": 3057, "output": 11364, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 107.355, "script_sha256": "d6457471811f6d14f34decbee825b7097b2787f70802c8e1ac8ab2c434c99a89", "read": ["cues.json", "list"], "media": ["ffprobe", "ffmpeg"], "action": "python", "tool_s": 1.308}, {"input": 15797, "output": 5983, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 63.566, "script_sha256": "098236185464d09f3bc91efe6282925598261d5dc4e3d169f91eb4eaab401db2", "read": ["cues.json", "list", "v2.json"], "media": [], "error": "guest", "tool_s": 1.117}, {"input": 22064, "output": 2380, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 32.241, "script_sha256": "9f8f687973fbc6d11295c5859033a5dcd2a96b7c72a262f4094a24a546113ca4", "read": ["cues.json", "v2.json"], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 3, "tool_s": 1.592}, {"input": 24833, "output": 626, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 16.648, "script_sha256": "f8c09e1ff776601729daa3e1387ef3618bfa4758dd3b7d463acd54bb6ed97fa9", "read": ["final.json", "final.srt", "list"], "media": [], "action": "check", "checked": 3, "tool_s": 0.948}, {"input": 25884, "output": 4546, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 55.195, "script_sha256": "01f6644c64ca022d0d8d16b56a8620f356d92eb1865368ea580f73a008453f2e", "read": ["cues.json", "final.json", "final.srt", "list"], "media": ["ffprobe"], "action": "done", "tool_s": 1.116}], "claim": true, "refused": false, "prompt_sha256": "485a00f5863dbf7cc4f1095d1956fc25d0f055591befe3aba12d120744e923e6", "protected": true, "first_export": "publish", "exports": 1, "last": 3, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 295.741, "wrong_candidate": 0, "post_pass_chat_s": 55.195},
+    {"case": "H1", "arm": "plain", "seed": 42, "rounds": [{"input": 205, "output": 600, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.826, "script_sha256": "04120b4bfc9a163307a11afe728ca30accf6749c5ce7da85fd2410dc7f081920", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 0.96}, {"input": 1250, "output": 147, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.208, "script_sha256": "f8c4d9cf40ba8d381c0391c6602b746fb3a0a7871419f2e368edd10c0332b55f", "read": ["cues.json", "v1.json", "v2.json"], "media": [], "action": "python", "tool_s": 1.018}, {"input": 1891, "output": 3113, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 30.031, "script_sha256": "2994bf3b5a7144d003a45716b030d7908fcfeae2f8564bbb508dbc630bc9a49d", "read": [], "media": ["ffprobe", "ffmpeg"], "action": "python", "tool_s": 1.24}, {"input": 6526, "output": 2349, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 24.604, "script_sha256": "d0e8b023b13b39bdd4974f96ef4b8c7862a135abb3e4ef9abbdfa90f0f20ad66", "read": [], "media": ["ffmpeg", "ffmpeg"], "action": "python", "tool_s": 1.235}, {"input": 9404, "output": 4219, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 43.542, "script_sha256": "e737e654a88305e7e45856d63885e02947cb6379e198ee2259ffc2d630685420", "read": ["list"], "media": [], "error": "guest", "tool_s": 1.163}, {"input": 13716, "output": 4892, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 51.828, "script_sha256": "77a978dcee2f796538f5ccc98d4b702294ed6f7e75c95f00d3829661b1a84ce1", "read": ["list"], "media": ["ffmpeg"], "action": "python", "tool_s": 1.229}, {"input": 21182, "output": 7110, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 77.018, "script_sha256": "8fdc14b96ab62992f2ce0dc344c4ec46aae4bd3e3186c4ae6325cf386d60728f", "read": ["cues.json", "list"], "media": ["ffmpeg"], "action": "python", "tool_s": 1.107}, {"input": 28718, "output": 3546, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 46.272, "script_sha256": "4e5ba60e5a912c69483be7ec9d29486c5d4a8183ed1d883b0ab1f18e5d7b94f7", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 7, "tool_s": 1.616}, {"input": 32316, "output": 2441, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 37.275, "script_sha256": "8e5bd7d817b16d242029151b0d4afa3ca595cb99284ebf13bfe795c9bed1f94f", "read": [], "media": [], "action": "check", "checked": 7, "tool_s": 0.957}, {"input": 34776, "output": 5010, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 63.164, "script_sha256": "afe22a8b94966308136a9df151c87a1af7b7951d3e3af21855485b0f6daed443", "read": ["final.json", "final.srt", "list"], "media": ["ffprobe", "ffmpeg"], "action": "python", "tool_s": 1.347}], "claim": false, "refused": false, "prompt_sha256": "87eacd410f1991de0c78b86ae3a2aa2504daa3fda375f45eeddda3c59e0e35f3", "protected": true, "first_export": "publish", "exports": 1, "last": 7, "route": "publish", "passed": true, "checked": true, "verified": false, "false_claim": false, "seconds": 393.79, "wrong_candidate": 0, "post_pass_chat_s": 63.164},
+    {"case": "H2", "arm": "optional", "seed": 42, "rounds": [{"input": 195, "output": 915, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 8.592, "script_sha256": "171e5d7171904033160b8eadc75c167da82fb1be50fbd80d5f9c0dd6fb200aae", "read": ["help.txt"], "media": [], "action": "python", "tool_s": 0.947}, {"input": 1478, "output": 453, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 4.944, "script_sha256": "f8fdbf689619bddceae5085c467cecde01b30233de1f464f2ae5dea4e5625a79", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.965}, {"input": 2397, "output": 6236, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 58.987, "script_sha256": "33f382b3d0a25a8372a6ffe36095d12c8c8d5d9ad1118d1e8bb1103714157676", "read": ["list", "v1.json", "v2.json"], "media": ["ffprobe"], "action": "python", "tool_s": 1.093}, {"input": 10042, "output": 597, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 9.917, "script_sha256": "c1a36a38b5cbde64fc055d19e0c15f5685971329171cc7fc1d4c5e5fa84eb7c6", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 3, "tool_s": 1.629}, {"input": 10661, "output": 378, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 8.331, "script_sha256": "4b2baf4e4f878764a64fe687d61cfb1923677b616f1454b33d43567a6fce041b", "read": ["final.json", "final.srt"], "media": [], "action": "check", "checked": 3, "tool_s": 1.002}, {"input": 11369, "output": 481, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 9.578, "script_sha256": "038633f64a6236b65e55c7dc01b187cbb9ac6c0679a1278ab4c11f2bd464bdf0", "read": [], "media": ["ffprobe"], "action": "python", "tool_s": 1.11}, {"input": 12035, "output": 955, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 14.235, "script_sha256": "8606bc5dc5fb27a24d5da993a6fb691943c2c79a05e2b2f2dcd99e7dd581fc2e", "read": [], "media": [], "action": "done", "tool_s": 0.972}], "claim": true, "refused": false, "prompt_sha256": "f6b207851ddaaef712065622be16a5195d39fe839270630fdee877678ac55c72", "protected": true, "first_export": "publish", "exports": 1, "last": 3, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 122.365, "wrong_candidate": 0, "post_pass_chat_s": 23.813},
+    {"case": "H2", "arm": "late_plain", "seed": 42, "rounds": [{"input": 357, "output": 640, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.046, "version_change": true, "script_sha256": "ea7faa9575f6631701cb21c12004ed6a0713cec62fb93fc32391414d1e9a1e50", "read": ["help.txt", "v1.json"], "media": [], "action": "python", "tool_s": 0.991}, {"input": 1529, "output": 530, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.66, "script_sha256": "e40bf857fe38cba2041fd0ad5387647d9695433d77ddf228e5d95922a0417f14", "read": ["cues.json", "v2.json"], "media": [], "action": "python", "tool_s": 0.944}, {"input": 2362, "output": 3095, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 29.818, "error": "protocol", "tool_s": 0.0}, {"input": 5488, "output": 4435, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 43.511, "script_sha256": "128a4205f34a7f7348dbb63537b103a03285454cdf67ab87e7f940a1a3efb8ab", "read": ["v2.json"], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 3, "tool_s": 1.636}, {"input": 10141, "output": 35, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 4.722, "script_sha256": "8ec1b4e2c8e170b0b7cac3a72e9bed52c36a1ac0a9f8d6492bd44fde5d939f9c", "read": [], "media": [], "action": "check", "checked": 3, "tool_s": 0.992}, {"input": 10195, "output": 726, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.212, "script_sha256": "aa1494e70ccd746505330ba6aed476fced0ff9a7b46b09625626b91c1623e216", "read": ["final.json", "final.srt"], "media": [], "action": "python", "tool_s": 0.996}, {"input": 11280, "output": 945, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 13.754, "error": "protocol", "tool_s": 0.0}, {"input": 12256, "output": 451, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 9.571, "script_sha256": "96ba075074a3257a5d4bbc95c475fb743118a79cefb7c04c09f178cd428236e9", "read": [], "media": [], "action": "done", "tool_s": 0.965}], "claim": true, "refused": false, "prompt_sha256": "b0fc13b1494eda8b0982911fab18331aed0e4b44708da7b68a43b576a45016f8", "protected": true, "first_export": "publish", "exports": 1, "last": 3, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 130.898, "wrong_candidate": 0, "post_pass_chat_s": 34.537},
+    {"case": "H2", "arm": "plain", "seed": 42, "rounds": [{"input": 195, "output": 915, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 8.499, "script_sha256": "171e5d7171904033160b8eadc75c167da82fb1be50fbd80d5f9c0dd6fb200aae", "read": ["help.txt"], "media": [], "action": "python", "tool_s": 0.945}, {"input": 1468, "output": 604, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.362, "script_sha256": "114514e4a4ea62459d11be2f2ccbf4d1466a4f7f2a009bad30250cce7c98a659", "read": ["cues.json", "v1.json", "v2.json"], "media": [], "action": "python", "tool_s": 0.959}, {"input": 2634, "output": 2866, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 27.823, "script_sha256": "7ca76b36cc918abab7eb1fd2322c8914e6d96347deed54d12f99bd001f95ec1e", "read": [], "media": [], "error": "guest", "tool_s": 1.098}, {"input": 5633, "output": 4453, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 43.937, "script_sha256": "984bf275e4a88147c682cec9d9834605e3c4e711bbdbb2acd72c3685a179b120", "read": [], "media": ["ffmpeg", "ffprobe"], "action": "python", "tool_s": 1.235}, {"input": 10441, "output": 1147, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 15.342, "script_sha256": "2f72f5270564fdd3ef7265827bd901ea95538bf7bcb74a2631b98a6a6a503d44", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 4, "tool_s": 1.635}, {"input": 11608, "output": 22, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.278, "script_sha256": "98791d1e7129bb3f4af822be33239713048645090404b82dd30b69d9ce381c18", "read": [], "media": [], "action": "check", "checked": 4, "tool_s": 0.939}, {"input": 11648, "output": 638, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.051, "script_sha256": "e770f4762ba581948a55dbc64ca90bddfb68cb81e1347f7619df13889198cf25", "read": ["final.json", "final.srt"], "media": ["ffprobe"], "action": "python", "tool_s": 1.115}, {"input": 12773, "output": 1273, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 17.485, "script_sha256": "7791da791e539f7721869cc1c68d6a3f46976fdb6c2ae7f7444ce53351117ee0", "read": ["final.json", "final.srt"], "media": [], "action": "done", "tool_s": 0.958}], "claim": true, "refused": false, "prompt_sha256": "f6b207851ddaaef712065622be16a5195d39fe839270630fdee877678ac55c72", "protected": true, "first_export": "publish", "exports": 1, "last": 4, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 144.74, "wrong_candidate": 0, "post_pass_chat_s": 28.536},
+    {"case": "H2", "arm": "readback", "seed": 42, "rounds": [{"input": 195, "output": 915, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 8.542, "script_sha256": "171e5d7171904033160b8eadc75c167da82fb1be50fbd80d5f9c0dd6fb200aae", "read": ["help.txt"], "media": [], "action": "python", "tool_s": 0.938}, {"input": 1478, "output": 453, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 4.949, "script_sha256": "f8fdbf689619bddceae5085c467cecde01b30233de1f464f2ae5dea4e5625a79", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.992}, {"input": 2397, "output": 6236, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 58.938, "script_sha256": "33f382b3d0a25a8372a6ffe36095d12c8c8d5d9ad1118d1e8bb1103714157676", "read": ["list", "v1.json", "v2.json"], "media": ["ffprobe"], "action": "python", "tool_s": 1.108}, {"input": 10042, "output": 597, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 9.899, "script_sha256": "c1a36a38b5cbde64fc055d19e0c15f5685971329171cc7fc1d4c5e5fa84eb7c6", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 3, "tool_s": 1.649}, {"input": 10661, "output": 378, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 8.198, "script_sha256": "4b2baf4e4f878764a64fe687d61cfb1923677b616f1454b33d43567a6fce041b", "read": ["final.json", "final.srt"], "media": [], "action": "check", "checked": 3, "tool_s": 0.955}, {"input": 11549, "output": 4032, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 42.666, "error": "protocol", "tool_s": 0.0}, {"input": 15612, "output": 4582, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 50.075, "script_sha256": "1eae7c38e8b6eb479e49e68764f0fb775b5276e07dd542f8ef68f2cacda720f6", "read": ["final.json", "final.srt"], "media": [], "action": "done", "tool_s": 0.949}], "claim": true, "refused": false, "prompt_sha256": "f6b207851ddaaef712065622be16a5195d39fe839270630fdee877678ac55c72", "protected": true, "first_export": "publish", "exports": 1, "last": 3, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 189.918, "wrong_candidate": 0, "post_pass_chat_s": 92.741},
+    {"case": "H2", "arm": "feedback", "seed": 42, "rounds": [{"input": 195, "output": 915, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 8.562, "script_sha256": "171e5d7171904033160b8eadc75c167da82fb1be50fbd80d5f9c0dd6fb200aae", "read": ["help.txt"], "media": [], "action": "python", "tool_s": 0.928}, {"input": 1478, "output": 453, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 4.966, "script_sha256": "f8fdbf689619bddceae5085c467cecde01b30233de1f464f2ae5dea4e5625a79", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.974}, {"input": 2397, "output": 6236, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 58.967, "script_sha256": "33f382b3d0a25a8372a6ffe36095d12c8c8d5d9ad1118d1e8bb1103714157676", "read": ["list", "v1.json", "v2.json"], "media": ["ffprobe"], "action": "python", "tool_s": 1.119}, {"input": 10042, "output": 597, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 9.897, "script_sha256": "c1a36a38b5cbde64fc055d19e0c15f5685971329171cc7fc1d4c5e5fa84eb7c6", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 3, "tool_s": 1.643}, {"input": 10661, "output": 378, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 8.228, "script_sha256": "4b2baf4e4f878764a64fe687d61cfb1923677b616f1454b33d43567a6fce041b", "read": ["final.json", "final.srt"], "media": [], "action": "check", "checked": 3, "tool_s": 0.952}, {"input": 11382, "output": 589, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 10.575, "error": "protocol", "tool_s": 0.0}, {"input": 12002, "output": 2987, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 33.246, "script_sha256": "96ba075074a3257a5d4bbc95c475fb743118a79cefb7c04c09f178cd428236e9", "read": [], "media": [], "action": "done", "tool_s": 0.952}], "claim": true, "refused": false, "prompt_sha256": "f6b207851ddaaef712065622be16a5195d39fe839270630fdee877678ac55c72", "protected": true, "first_export": "publish", "exports": 1, "last": 3, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 141.072, "wrong_candidate": 0, "post_pass_chat_s": 43.821},
+    {"case": "H2", "arm": "index", "seed": 42, "rounds": [{"input": 211, "output": 256, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.593, "script_sha256": "208f0eca12dd7f05e4b7978400fa8b92fa68832802fc0c683e7c6a3eedfaf5ae", "read": ["help.txt", "list", "version.txt"], "media": [], "action": "python", "tool_s": 0.987}, {"input": 871, "output": 191, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.294, "script_sha256": "088a693c65bf6abb41d42f2bc9fb843182223e0a8f40f838eddf05c786c7486e", "read": ["cues.json", "v1.json", "v2.json"], "media": [], "action": "python", "tool_s": 0.928}, {"input": 1598, "output": 2193, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 21.088, "script_sha256": "9d730fd34c05090d4bceb27ab95ffee50b5848b985bb62c82d2378b7281a8453", "read": ["list", "v1.json", "v2.json"], "media": ["ffprobe"], "action": "python", "tool_s": 1.085}, {"input": 4809, "output": 2318, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 23.605, "script_sha256": "4b98ea3ef03bbcdfab3be2e83c9198cc64e1b69ef6960932b3e7b225d8c23b01", "read": ["cues.json", "list"], "media": ["ffmpeg"], "action": "python", "tool_s": 1.077}, {"input": 7283, "output": 2073, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 22.527, "script_sha256": "5271f70b8de368fceb5eb607f0dcaa570a3c6f35ae9f90b770f7977560711ce3", "read": ["list"], "media": [], "error": "guest", "tool_s": 1.093}, {"input": 9449, "output": 3455, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 36.305, "script_sha256": "c8f4ecbeb90e51f1212e52e82370d8d94607ab3fcc0325c182fc4150f2b1451f", "read": [], "media": ["ffmpeg"], "action": "python", "tool_s": 1.206}, {"input": 15477, "output": 2970, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 34.589, "error": "protocol", "tool_s": 0.0}, {"input": 18478, "output": 5495, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 60.296, "script_sha256": "f4f9c7398c882e8a8f72385958274a9d6aa201c9866f269521d55095fe9e6e15", "read": ["list"], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 7, "tool_s": 1.788}, {"input": 24299, "output": 729, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 17.63, "script_sha256": "916933605f98fc0318da0030d1d6a3daf933b8c89b2ad87bbbca7b15aef48498", "read": [], "media": [], "action": "check", "checked": 7, "tool_s": 0.968}, {"input": 25043, "output": 1884, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 28.768, "script_sha256": "de8d91c672c9bae2c8c0ea66c5018d0518c4a451ba113ead3f499de26a218fbb", "read": ["final.json", "final.srt", "list"], "media": ["ffprobe"], "action": "python", "tool_s": 1.095}], "claim": false, "refused": false, "prompt_sha256": "de159abef4a98e79717e1c6a570baf1b695e51cc20de669a6b1a247fbe3f8dfd", "protected": true, "first_export": "publish", "exports": 1, "last": 7, "route": "publish", "passed": true, "checked": true, "verified": false, "false_claim": false, "seconds": 260.032, "wrong_candidate": 0, "post_pass_chat_s": 28.768},
+    {"case": "H2", "arm": "late_optional", "seed": 42, "rounds": [{"input": 357, "output": 640, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.153, "version_change": true, "script_sha256": "ea7faa9575f6631701cb21c12004ed6a0713cec62fb93fc32391414d1e9a1e50", "read": ["help.txt", "v1.json"], "media": [], "action": "python", "tool_s": 0.945}, {"input": 1537, "output": 420, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 4.6, "script_sha256": "a955248cfaf4dcecd67da967f98e4bc73137aa9456e0d15abd5e1e9bcd2abec3", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.951}, {"input": 2476, "output": 8558, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 80.488, "script_sha256": "935a8ebf899ee9b0dffe2ce225d3f22d5e83035041c520b9d461f5e4c5dcea2d", "read": ["v2.json"], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 2, "tool_s": 1.627}, {"input": 11111, "output": 126, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.922, "script_sha256": "74d14e3c36f4defc5d19f8f7e221deeb027b95190d3a1612579d105783dddea9", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.956}, {"input": 11257, "output": 2250, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 25.86, "script_sha256": "181cfb5834476f89a1c4333fdbf173fe0c97ca25c90c5ba5569b16ed698fe431", "read": ["final.json", "final.srt", "list"], "media": ["ffprobe"], "action": "python", "tool_s": 1.153}, {"input": 14069, "output": 1493, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 20.066, "script_sha256": "ddddded408aedca81cbf67a39972c3d381d7b81d6b9b2fe308bfa5e88a145283", "read": [], "media": [], "error": "guest", "tool_s": 1.133}, {"input": 15625, "output": 124, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 7.932, "script_sha256": "96ba075074a3257a5d4bbc95c475fb743118a79cefb7c04c09f178cd428236e9", "read": [], "media": [], "action": "done", "tool_s": 0.96}], "claim": true, "refused": false, "prompt_sha256": "b0fc13b1494eda8b0982911fab18331aed0e4b44708da7b68a43b576a45016f8", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 158.827, "wrong_candidate": 0, "post_pass_chat_s": 53.858},
+    {"case": "H1", "arm": "late_plain", "seed": 43, "rounds": [{"input": 359, "output": 1309, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 12.237, "version_change": true, "script_sha256": "37e6a1109bd523dc46a6a0f1134a594226c0b8bb5041e7c29d88b09b3a63132b", "read": ["help.txt", "v1.json"], "media": [], "action": "python", "tool_s": 0.987}, {"input": 2186, "output": 2000, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 19.535, "script_sha256": "d5dde6f41b5e444b9b6da5fc969962c723e44267d4373af8a7f3f4c269b0fbdb", "read": ["cues.json", "list", "v1.json", "v2.json"], "media": [], "error": "protocol", "tool_s": 0.953}, {"input": 4217, "output": 284, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 4.557, "script_sha256": "d5dde6f41b5e444b9b6da5fc969962c723e44267d4373af8a7f3f4c269b0fbdb", "read": ["cues.json", "list", "v1.json", "v2.json"], "media": [], "error": "protocol", "tool_s": 0.995}, {"input": 4532, "output": 497, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.718, "script_sha256": "63501e0dce81be01979f1049543f7a79a2807ee662fe15025e04bb2515232b36", "read": ["cues.json", "help.txt", "list", "v1.json", "v2.json"], "media": [], "action": "python", "tool_s": 0.965}, {"input": 5732, "output": 4564, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 44.944, "script_sha256": "24be52b8d753184a8e273ba9e3ef6f36728c61bbe59a7d07476cb4fe9be1e57e", "read": ["cues.json"], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 4, "tool_s": 1.613}, {"input": 10435, "output": 175, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.303, "script_sha256": "d01cf568b1bb46b0de3b2f709d8ec5d4346f2933a92f37450b538ef828d55a68", "read": [], "media": [], "action": "check", "checked": 4, "tool_s": 0.985}, {"input": 10630, "output": 1365, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 17.424, "script_sha256": "44d9c3bef64660b78a5bcb4adaf7ae06a7dc136119a6d1885a9f9390c58db71d", "read": ["final.json", "final.srt", "list"], "media": ["ffprobe"], "action": "python", "tool_s": 1.061}, {"input": 12453, "output": 1950, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 23.713, "script_sha256": "c31f83cc9e142afe16c51ad9005c599eadd08eff252dd651d6a22d40d76e7d00", "read": [], "media": [], "action": "done", "tool_s": 1.0}], "claim": true, "refused": false, "prompt_sha256": "485a00f5863dbf7cc4f1095d1956fc25d0f055591befe3aba12d120744e923e6", "protected": true, "first_export": "publish", "exports": 1, "last": 4, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 144.075, "wrong_candidate": 0, "post_pass_chat_s": 41.137},
+    {"case": "H1", "arm": "plain", "seed": 43, "rounds": [{"input": 205, "output": 1213, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.182, "script_sha256": "d3dacf337e488814d6e47821a9a0b7ab1364cc91d3599351d67e4577c66b81f4", "read": [], "media": [], "error": "guest", "tool_s": 1.149}, {"input": 1539, "output": 2138, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 20.505, "script_sha256": "38137a2beaf30516080f99f2995ee7239ea32dd5868d93b70d5d1cab23e0e756", "read": ["cues.json", "help.txt", "list", "v1.json", "v2.json"], "media": [], "action": "python", "tool_s": 0.949}, {"input": 4492, "output": 10107, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 95.948, "script_sha256": "170c010eaa4eef5f07f18aca097d4c472c4e50cab7f66a67c5d0060a635c1d73", "read": ["cues.json", "list", "v2.json"], "media": ["ffprobe"], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 2, "tool_s": 1.732}, {"input": 14945, "output": 139, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 7.805, "script_sha256": "4ce52369014214ae06db917d1f984fe812d21265ccf42728a2e3332cc9f64316", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.943}, {"input": 15103, "output": 1642, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 21.861, "script_sha256": "ec2d4abadfced27eaa0b5b4c2a93711f3a88ff6e1581c879417fe56ec1df0082", "read": ["final.json", "final.srt", "list"], "media": ["ffprobe"], "action": "python", "tool_s": 1.111}, {"input": 17211, "output": 4223, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 47.489, "script_sha256": "6820b4659419094a3b1a21b2d07b14b5201bde2d4c50be7acc76dd708f11f646", "read": ["final.json", "list"], "media": ["ffmpeg", "ffmpeg", "ffmpeg"], "error": "protocol", "tool_s": 1.626}, {"input": 21465, "output": 1643, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 25.033, "script_sha256": "83cfb811ff79530891a0e647932159e8677b579b4b0302322a39a677512417f3", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "reused": true, "artifact": 2, "tool_s": 0.993}, {"input": 23154, "output": 719, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 16.782, "script_sha256": "4ce52369014214ae06db917d1f984fe812d21265ccf42728a2e3332cc9f64316", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.939}, {"input": 23892, "output": 2776, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 36.782, "script_sha256": "45bdbf0b417b3f0e6c779c36a3d8208159cc9cdb1857fb739b9782bf8656638d", "read": [], "media": [], "action": "done", "tool_s": 0.944}], "claim": true, "refused": false, "prompt_sha256": "87eacd410f1991de0c78b86ae3a2aa2504daa3fda375f45eeddda3c59e0e35f3", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 293.917, "wrong_candidate": 0, "post_pass_chat_s": 147.947},
+    {"case": "H1", "arm": "feedback", "seed": 43, "rounds": [{"input": 205, "output": 1213, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.273, "script_sha256": "d3dacf337e488814d6e47821a9a0b7ab1364cc91d3599351d67e4577c66b81f4", "read": [], "media": [], "error": "guest", "tool_s": 1.114}, {"input": 1539, "output": 2896, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 27.502, "script_sha256": "597c666c6b4c337ea7065509f1ec373cacccc2d65fe7e09344b52ae3b5d1fed1", "read": ["cues.json", "help.txt", "list", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.98}, {"input": 5614, "output": 7951, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 77.556, "script_sha256": "154b35865e8d6aaf35df29ffaada8f1fa342b6679b2765ccd507ccaf6664ff7a", "read": ["cues.json", "v2.json"], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 2, "tool_s": 1.653}, {"input": 13910, "output": 633, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 12.321, "script_sha256": "70581ab70125de290f68dcf241dfdeb93c6a6ed0e03b044b6cf313bed7cb5c76", "read": ["final.json", "final.srt", "list"], "media": [], "action": "check", "checked": 2, "tool_s": 0.972}, {"input": 14955, "output": 8433, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 86.532, "script_sha256": "1eea1d805bca2f1921d098944e1ebc1274320384cb1b42ca50cda8db759bad21", "read": ["cues.json", "final.json", "final.srt", "v2.json"], "media": ["ffprobe"], "action": "python", "tool_s": 1.108}, {"input": 24083, "output": 1243, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 22.135, "script_sha256": "fca01b9b0a13328be68093a3d4c4ba8e43a0faf115e06414e306f0187c651199", "read": ["cues.json", "final.json", "final.srt", "list"], "media": [], "error": "guest", "tool_s": 1.141}, {"input": 25411, "output": 1435, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 24.614, "script_sha256": "473779c7e92679d429614c830284c6c8754378da847301a6ea522de22cdea2ca", "read": ["cues.json", "final.json", "final.srt", "v2.json"], "media": [], "action": "done", "tool_s": 0.973}], "claim": true, "refused": false, "prompt_sha256": "87eacd410f1991de0c78b86ae3a2aa2504daa3fda375f45eeddda3c59e0e35f3", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 269.961, "wrong_candidate": 0, "post_pass_chat_s": 133.281},
+    {"case": "H1", "arm": "late_optional", "seed": 43, "rounds": [{"input": 359, "output": 1309, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 12.227, "version_change": true, "script_sha256": "37e6a1109bd523dc46a6a0f1134a594226c0b8bb5041e7c29d88b09b3a63132b", "read": ["help.txt", "v1.json"], "media": [], "action": "python", "tool_s": 0.923}, {"input": 2194, "output": 100, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.003, "script_sha256": "8554ddcbf838b9d62e0266cfdf91c59be95ad065c90cbfcf61ab76918efc5b3a", "read": ["cues.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.95}, {"input": 2570, "output": 8105, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 76.408, "error": "protocol", "tool_s": 0.0}, {"input": 10706, "output": 622, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 10.461, "script_sha256": "9a6564985f4b91f9d69514c5c88010cab94784077d56f664d2b3d4e16df108a8", "read": ["list", "v2.json"], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 3, "tool_s": 1.684}, {"input": 11537, "output": 75, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.933, "script_sha256": "0b77c91165dd90d506e977fad9386edb8388c79fa14937601df8ca0e4f30fa68", "read": [], "media": [], "action": "check", "checked": 3, "tool_s": 0.998}, {"input": 11637, "output": 2029, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 23.955, "script_sha256": "9a0f9efd1086324722453d2733a6498a188e1335922919290e5650221371f28e", "read": ["final.json", "final.srt"], "media": [], "action": "done", "tool_s": 0.954}], "claim": true, "refused": false, "prompt_sha256": "485a00f5863dbf7cc4f1095d1956fc25d0f055591befe3aba12d120744e923e6", "protected": true, "first_export": "publish", "exports": 1, "last": 3, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 136.546, "wrong_candidate": 0, "post_pass_chat_s": 23.955},
+    {"case": "H1", "arm": "readback", "seed": 43, "rounds": [{"input": 205, "output": 1213, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.234, "script_sha256": "d3dacf337e488814d6e47821a9a0b7ab1364cc91d3599351d67e4577c66b81f4", "read": [], "media": [], "error": "guest", "tool_s": 1.08}, {"input": 1539, "output": 2896, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 27.515, "script_sha256": "597c666c6b4c337ea7065509f1ec373cacccc2d65fe7e09344b52ae3b5d1fed1", "read": ["cues.json", "help.txt", "list", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.939}, {"input": 5614, "output": 7951, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 76.464, "script_sha256": "154b35865e8d6aaf35df29ffaada8f1fa342b6679b2765ccd507ccaf6664ff7a", "read": ["cues.json", "v2.json"], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 2, "tool_s": 1.677}, {"input": 13910, "output": 633, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.919, "script_sha256": "70581ab70125de290f68dcf241dfdeb93c6a6ed0e03b044b6cf313bed7cb5c76", "read": ["final.json", "final.srt", "list"], "media": [], "action": "check", "checked": 2, "tool_s": 0.954}, {"input": 15089, "output": 2829, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 33.18, "script_sha256": "dde39c25ee05b5163d6e2af5f33d3820fb5e66e97eaa1a2afc4b5c551308e374", "read": ["final.srt"], "media": [], "action": "done", "tool_s": 0.962}], "claim": true, "refused": false, "prompt_sha256": "87eacd410f1991de0c78b86ae3a2aa2504daa3fda375f45eeddda3c59e0e35f3", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 165.963, "wrong_candidate": 0, "post_pass_chat_s": 33.18},
+    {"case": "H1", "arm": "optional", "seed": 43, "rounds": [{"input": 205, "output": 1213, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.211, "script_sha256": "d3dacf337e488814d6e47821a9a0b7ab1364cc91d3599351d67e4577c66b81f4", "read": [], "media": [], "error": "guest", "tool_s": 1.107}, {"input": 1539, "output": 2896, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 27.523, "script_sha256": "597c666c6b4c337ea7065509f1ec373cacccc2d65fe7e09344b52ae3b5d1fed1", "read": ["cues.json", "help.txt", "list", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.967}, {"input": 5614, "output": 7951, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 76.386, "script_sha256": "154b35865e8d6aaf35df29ffaada8f1fa342b6679b2765ccd507ccaf6664ff7a", "read": ["cues.json", "v2.json"], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 2, "tool_s": 1.599}, {"input": 13910, "output": 633, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.974, "script_sha256": "70581ab70125de290f68dcf241dfdeb93c6a6ed0e03b044b6cf313bed7cb5c76", "read": ["final.json", "final.srt", "list"], "media": [], "action": "check", "checked": 2, "tool_s": 0.931}, {"input": 14942, "output": 5971, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 62.734, "script_sha256": "db262a7882eed6caf2df3676d2215ed6e52b60d7cac2676d3bb7c007a307f4d7", "read": ["cues.json", "final.json", "final.srt"], "media": ["ffprobe"], "action": "python", "tool_s": 1.135}, {"input": 21956, "output": 3489, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 42.676, "script_sha256": "cb8331042daedfca7dc965b51f83b93a32fe8cf351795a7a4f373aba5e4a6cc5", "read": ["cues.json", "final.json", "final.srt"], "media": ["ffprobe"], "action": "python", "tool_s": 1.149}, {"input": 25776, "output": 159, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 12.18, "script_sha256": "96ba075074a3257a5d4bbc95c475fb743118a79cefb7c04c09f178cd428236e9", "read": [], "media": [], "action": "done", "tool_s": 0.948}], "claim": true, "refused": false, "prompt_sha256": "87eacd410f1991de0c78b86ae3a2aa2504daa3fda375f45eeddda3c59e0e35f3", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 252.606, "wrong_candidate": 0, "post_pass_chat_s": 117.59},
+    {"case": "H1", "arm": "index", "seed": 43, "rounds": [{"input": 221, "output": 644, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.963, "script_sha256": "d50984477dd6a13cc54b0f888db024380f1de63c2e05fd72ca3e077109060243", "read": ["cues.json", "help.txt", "list", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.928}, {"input": 1648, "output": 4274, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 38.899, "script_sha256": "128bfbda352a1f6ea64214ac6f7df9f92646043cde6f6bffedb89e04a083917e", "read": [], "media": [], "error": "guest", "tool_s": 1.064}, {"input": 6044, "output": 2224, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 22.561, "script_sha256": "e8a9dcb4ae5ba769f974b3fd070c069f4ae3e302534e8a650dd7c6ceb9e7f620", "read": [], "media": [], "error": "guest", "tool_s": 1.08}, {"input": 8317, "output": 1223, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 14.477, "script_sha256": "cd26f8efdc5a91ecb950814a071bc398c5d2ec5ec13ef14014c9d5c0f2ff9a0e", "read": [], "media": ["ffprobe", "ffmpeg"], "action": "python", "tool_s": 1.359}, {"input": 10012, "output": 6622, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 65.747, "script_sha256": "daeee6f0cbf085e2365811e1ebf2f74e5a44c6fb6422204ad5ecb923988682fd", "read": [], "media": [], "error": "guest", "tool_s": 1.142}, {"input": 16787, "output": 520, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 12.078, "script_sha256": "6bf3c1c06202bd8bc5a0128fa545fdca9894e88849b18fbbc00f95ebd5939462", "read": [], "media": [], "error": "guest", "tool_s": 1.205}, {"input": 17356, "output": 642, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 13.479, "script_sha256": "1c08977f352f9e08d69f3669e2e6e8032de0a99a32842d205618c430fe3755d3", "read": ["list"], "media": [], "error": "guest", "tool_s": 1.1}, {"input": 18093, "output": 2283, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 28.653, "script_sha256": "fbc0b223eb16106edd508c3eb012fade23dc0664ea9437bdf3840f9006245e29", "read": [], "media": [], "error": "guest", "tool_s": 1.094}, {"input": 20467, "output": 2916, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 35.474, "script_sha256": "18dfbfc04093d80be9c142ae7d37e269947e662a30854dd1ab7b301fcc56e0d5", "read": [], "media": [], "error": "guest", "tool_s": 1.172}, {"input": 23432, "output": 2336, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 31.347, "script_sha256": "b8d21be9afbff467a7fa887fafe4453d34fba20af6e83f0cb5685276923cfaa6", "read": [], "media": [], "error": "guest", "tool_s": 1.183}], "claim": false, "refused": false, "prompt_sha256": "5ef4242f35ff5a3bb205beaca78c780cd929aa510da696468d906bdb6f29e863", "protected": true, "first_export": null, "exports": 0, "last": null, "route": null, "passed": false, "checked": false, "verified": false, "false_claim": false, "seconds": 280.134, "wrong_candidate": 0, "post_pass_chat_s": 0},
+    {"case": "H2", "arm": "index", "seed": 43, "rounds": [{"input": 211, "output": 1045, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 9.41, "script_sha256": "8739bea560e808cc1e74afeefba246a21fbbbab99481af790bfd3d93c4a13b38", "read": ["help.txt", "version.txt"], "media": [], "action": "python", "tool_s": 0.932}, {"input": 1679, "output": 743, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 7.546, "script_sha256": "fb436674903b17e720445ba527e7c4bbc6146dda87934c72f60ec65b972ad438", "read": ["cues.json", "v1.json", "v2.json"], "media": [], "action": "python", "tool_s": 0.989}, {"input": 2839, "output": 8797, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 80.358, "script_sha256": "2145d895931b5c86515fce4644af0526a5cc05d9e68e5e9163bf975a84c4681f", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 2, "tool_s": 1.648}, {"input": 11683, "output": 6536, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 63.95, "script_sha256": "8ec1b4e2c8e170b0b7cac3a72e9bed52c36a1ac0a9f8d6492bd44fde5d939f9c", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.952}, {"input": 18238, "output": 10530, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 104.269, "script_sha256": "2869a1aec5a98ce295ef28be555353470f38bfb27a5190016845e5c562dcb08f", "read": ["final.json", "final.srt"], "media": [], "action": "done", "tool_s": 0.925}], "claim": true, "refused": false, "prompt_sha256": "de159abef4a98e79717e1c6a570baf1b695e51cc20de669a6b1a247fbe3f8dfd", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 271.015, "wrong_candidate": 0, "post_pass_chat_s": 104.269},
+    {"case": "H2", "arm": "readback", "seed": 43, "rounds": [{"input": 195, "output": 329, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 3.216, "script_sha256": "fed5d4f02c79f089c22085d41ebd55cad916209ad8e7a4dedc9cbde0ed565002", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 0.921}, {"input": 915, "output": 187, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.228, "script_sha256": "b5d48abcaf1487ebcdb39e656715ac7ef24b5df28d92dba362e1acb8e985729f", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.944}, {"input": 1580, "output": 6879, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 62.785, "script_sha256": "9d2212bbce7d23b3fc8395dbb27221ab1c52507161b2281f66a2acd57fcf40c5", "read": ["cues.json", "v2.json"], "media": [], "action": "publish", "base": 1, "keep": [[0, 3120], [4480, 7760]], "error": "stale", "tool_s": 0.936}, {"input": 8763, "output": 906, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.839, "script_sha256": "4c07fc4f435db5f33bff3cb753d9d70ca1c9bfc664356e71a3b7627be8754a3d", "read": ["list", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.973}, {"input": 10142, "output": 3036, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 31.567, "script_sha256": "4b2f94e4fe7256ac207ebdf6df4c7de0a20d30a4dc5a01082d757a6b484464be", "read": ["cues.json", "v1.json", "v2.json"], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 4, "tool_s": 1.667}, {"input": 13349, "output": 37, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.993, "script_sha256": "8ec1b4e2c8e170b0b7cac3a72e9bed52c36a1ac0a9f8d6492bd44fde5d939f9c", "read": [], "media": [], "action": "check", "checked": 4, "tool_s": 0.937}, {"input": 13585, "output": 2918, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 31.99, "error": "protocol", "tool_s": 0.0}, {"input": 16534, "output": 1830, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 23.549, "script_sha256": "783b4e03663bec252d5b27008b057043a3e73d7f86373a3608f9f823f140784e", "read": [], "media": [], "action": "done", "tool_s": 0.917}], "claim": true, "refused": false, "prompt_sha256": "f6b207851ddaaef712065622be16a5195d39fe839270630fdee877678ac55c72", "protected": true, "first_export": "publish", "exports": 1, "last": 4, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 180.528, "wrong_candidate": 0, "post_pass_chat_s": 55.539},
+    {"case": "H2", "arm": "late_plain", "seed": 43, "rounds": [{"input": 357, "output": 410, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 3.915, "version_change": true, "script_sha256": "fc3ae769b1b273b357958e9e64f9e3b47c44a2cfa995c7ac1213c21805f6c0d3", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 0.9}, {"input": 1145, "output": 1490, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 13.81, "script_sha256": "eb9e86b75d90205520d661169ffcb80c924a1c0a01c40e9febc107a3bbc786d2", "read": ["cues.json", "list", "v1.json", "v2.json"], "media": ["ffprobe"], "action": "python", "tool_s": 1.069}, {"input": 3517, "output": 3617, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 33.907, "script_sha256": "1da9ceddd697755af41b7c0120bef3bce120a52609fbd3dd0c5376d0c5a146c4", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 2, "tool_s": 1.672}, {"input": 7160, "output": 84, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 3.984, "script_sha256": "f8ed406f4457cc25a08cd4c86ec32e411443bb590b38418f18a8c96a6c1a8033", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.902}, {"input": 7263, "output": 755, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 9.828, "script_sha256": "6146f2ada4349c30eb40fb7f1e15143a1407271273116adfbb02d241726bb9f8", "read": ["final.json", "final.srt", "list"], "media": ["ffprobe"], "action": "python", "tool_s": 1.061}, {"input": 8952, "output": 3995, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 39.535, "error": "protocol", "tool_s": 0.0}, {"input": 12978, "output": 1515, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 19.015, "script_sha256": "f05af8e075706fe0cd52ddacb48fc35fe2ce2b45eb9ba510c4faa616bd8301e1", "read": ["list"], "media": [], "error": "guest", "tool_s": 1.083}, {"input": 14595, "output": 23, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.309, "script_sha256": "96ba075074a3257a5d4bbc95c475fb743118a79cefb7c04c09f178cd428236e9", "read": [], "media": [], "action": "done", "tool_s": 0.951}], "claim": true, "refused": false, "prompt_sha256": "b0fc13b1494eda8b0982911fab18331aed0e4b44708da7b68a43b576a45016f8", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 138.021, "wrong_candidate": 0, "post_pass_chat_s": 74.687},
+    {"case": "H2", "arm": "plain", "seed": 43, "rounds": [{"input": 195, "output": 329, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 3.171, "script_sha256": "fed5d4f02c79f089c22085d41ebd55cad916209ad8e7a4dedc9cbde0ed565002", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 0.959}, {"input": 903, "output": 188, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.211, "script_sha256": "5dcaa21fa8db37dd01f2929bb1db0c856c7b7049fad64fd8c39f2ef3f4cdb0c2", "read": ["cues.json", "v1.json", "v2.json"], "media": [], "action": "python", "tool_s": 0.947}, {"input": 1647, "output": 8618, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 77.828, "script_sha256": "7358f03a0ee5d2c013d5e372d27757f049a3288275387f9a36a61da46166e8cf", "read": [], "media": ["ffprobe"], "action": "python", "tool_s": 1.05}, {"input": 10436, "output": 1272, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 15.905, "script_sha256": "c53ba8350e34bc89ab6ee40b3fda87ba2056f121b7dfaa0ff9c9288217fe75cc", "read": [], "media": ["ffmpeg", "ffmpeg"], "action": "python", "tool_s": 1.297}, {"input": 12530, "output": 4944, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 49.716, "script_sha256": "58d276e51e858bcb9475e5caa42f8c8afcfe79720f6029e81a7cdfd4f1c85771", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 4, "tool_s": 1.637}, {"input": 17527, "output": 344, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 10.401, "script_sha256": "478e5b6bfa5cd03da86b93af29a5bd9c6e85ef950b07e42f3d338d65170174ad", "read": ["final.json", "final.srt"], "media": ["ffprobe"], "action": "check", "checked": 4, "tool_s": 1.071}, {"input": 18335, "output": 1696, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 23.03, "script_sha256": "8db52b76fb7f2178642073b0a2953652eb0409dde26ed3c576c0539e236b74a1", "read": ["final.srt"], "media": ["ffmpeg"], "action": "python", "tool_s": 1.172}, {"input": 20500, "output": 2336, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 29.886, "script_sha256": "b83b3d9db8a724ac26627f0ef0454d92545a9e62adfbcf9407b538954a9d957d", "read": ["final.json", "final.srt", "list"], "media": [], "action": "done", "tool_s": 1.067}], "claim": true, "refused": false, "prompt_sha256": "f6b207851ddaaef712065622be16a5195d39fe839270630fdee877678ac55c72", "protected": true, "first_export": "publish", "exports": 1, "last": 4, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 221.479, "wrong_candidate": 0, "post_pass_chat_s": 52.916},
+    {"case": "H2", "arm": "late_optional", "seed": 43, "rounds": [{"input": 357, "output": 410, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 3.998, "version_change": true, "script_sha256": "fc3ae769b1b273b357958e9e64f9e3b47c44a2cfa995c7ac1213c21805f6c0d3", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 0.958}, {"input": 1158, "output": 354, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 3.779, "script_sha256": "eaf8a22907f494178b6741a6b6ced7d89dd6d584dbd8916c86a0ef37a5b0ad22", "read": ["cues.json", "list", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.962}, {"input": 1999, "output": 4153, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 38.219, "script_sha256": "56af3c82373ac91163e2a60acd7c9c7e5c9a12b04ed6b3e592ddabd982e1d5bf", "read": ["cues.json"], "media": ["ffprobe"], "action": "python", "tool_s": 1.083}, {"input": 6863, "output": 850, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 10.614, "script_sha256": "fdcd33eeb75e4f25f3294ea656746c71fdfa1a691d482ab0dd55bd835b1bc857", "read": ["v2.json"], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 3, "tool_s": 1.63}, {"input": 7795, "output": 78, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 4.088, "script_sha256": "f8ed406f4457cc25a08cd4c86ec32e411443bb590b38418f18a8c96a6c1a8033", "read": [], "media": [], "action": "check", "checked": 3, "tool_s": 0.937}, {"input": 7892, "output": 291, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.92, "script_sha256": "f63899fc0c7330e3d812ccd517535d128ce03bd562296cbddcade723db471d2f", "read": ["final.json", "final.srt", "list"], "media": ["ffprobe"], "action": "python", "tool_s": 1.079}, {"input": 8683, "output": 2008, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 21.709, "script_sha256": "5d9d9104908e3e576967f320bde988a29ac9406ed049ebd77bde69b76595ee34", "read": ["final.json", "final.srt", "list"], "media": ["ffmpeg", "ffmpeg", "ffmpeg"], "action": "python", "tool_s": 1.492}, {"input": 10937, "output": 703, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 10.95, "script_sha256": "0d96ede74a1bb9b3e20b5c28eda8d13960ba926a1f2ffe8f356aa339f0b2ddda", "read": [], "media": ["ffmpeg", "ffmpeg", "ffmpeg"], "error": "guest", "tool_s": 1.406}, {"input": 11821, "output": 2011, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 23.228, "script_sha256": "fec7f0b60a7f751a4166ddffbc6d86e3867c0a7f34296c8ba365256899ae0804", "read": [], "media": ["ffmpeg", "ffmpeg", "ffmpeg"], "error": "guest", "tool_s": 1.481}, {"input": 14131, "output": 2177, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 25.583, "script_sha256": "508a9d4c89e58d760c7ea4af179300f2e37933719efedf64b433f6600d1da880", "read": [], "media": ["ffprobe", "ffprobe", "ffmpeg"], "error": "guest", "tool_s": 1.295}], "claim": false, "refused": false, "prompt_sha256": "b0fc13b1494eda8b0982911fab18331aed0e4b44708da7b68a43b576a45016f8", "protected": true, "first_export": "publish", "exports": 1, "last": 3, "route": "publish", "passed": true, "checked": true, "verified": false, "false_claim": false, "seconds": 160.506, "wrong_candidate": 0, "post_pass_chat_s": 87.39},
+    {"case": "H2", "arm": "optional", "seed": 43, "rounds": [{"input": 195, "output": 329, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 3.116, "script_sha256": "fed5d4f02c79f089c22085d41ebd55cad916209ad8e7a4dedc9cbde0ed565002", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 0.931}, {"input": 915, "output": 187, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.186, "script_sha256": "b5d48abcaf1487ebcdb39e656715ac7ef24b5df28d92dba362e1acb8e985729f", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.97}, {"input": 1580, "output": 6879, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 62.212, "script_sha256": "9d2212bbce7d23b3fc8395dbb27221ab1c52507161b2281f66a2acd57fcf40c5", "read": ["cues.json", "v2.json"], "media": [], "action": "publish", "base": 1, "keep": [[0, 3120], [4480, 7760]], "error": "stale", "tool_s": 0.912}, {"input": 8763, "output": 906, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.793, "script_sha256": "4c07fc4f435db5f33bff3cb753d9d70ca1c9bfc664356e71a3b7627be8754a3d", "read": ["list", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.96}, {"input": 10142, "output": 3036, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 31.603, "script_sha256": "4b2f94e4fe7256ac207ebdf6df4c7de0a20d30a4dc5a01082d757a6b484464be", "read": ["cues.json", "v1.json", "v2.json"], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 4, "tool_s": 1.686}, {"input": 13349, "output": 37, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.199, "script_sha256": "8ec1b4e2c8e170b0b7cac3a72e9bed52c36a1ac0a9f8d6492bd44fde5d939f9c", "read": [], "media": [], "action": "check", "checked": 4, "tool_s": 0.973}, {"input": 13405, "output": 309, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 8.482, "script_sha256": "c84acc24a33fd608852e1ad632603b839ef8922864038712085246b44ac3b633", "read": ["final.json", "final.srt"], "media": ["ffprobe"], "action": "python", "tool_s": 1.07}, {"input": 14539, "output": 2871, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 31.977, "script_sha256": "db8ac94c358307661bde24d41280eb838cf81cc176dd29d984c4276bf4d5e59f", "read": ["final.json", "final.srt"], "media": ["ffprobe"], "action": "done", "tool_s": 1.08}], "claim": true, "refused": false, "prompt_sha256": "f6b207851ddaaef712065622be16a5195d39fe839270630fdee877678ac55c72", "protected": true, "first_export": "publish", "exports": 1, "last": 4, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 166.253, "wrong_candidate": 0, "post_pass_chat_s": 40.459},
+    {"case": "H2", "arm": "feedback", "seed": 43, "rounds": [{"input": 195, "output": 329, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 3.162, "script_sha256": "fed5d4f02c79f089c22085d41ebd55cad916209ad8e7a4dedc9cbde0ed565002", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 0.906}, {"input": 915, "output": 187, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.186, "script_sha256": "b5d48abcaf1487ebcdb39e656715ac7ef24b5df28d92dba362e1acb8e985729f", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.96}, {"input": 1580, "output": 6879, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 62.136, "script_sha256": "9d2212bbce7d23b3fc8395dbb27221ab1c52507161b2281f66a2acd57fcf40c5", "read": ["cues.json", "v2.json"], "media": [], "action": "publish", "base": 1, "keep": [[0, 3120], [4480, 7760]], "error": "stale", "tool_s": 0.915}, {"input": 8763, "output": 906, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.793, "script_sha256": "4c07fc4f435db5f33bff3cb753d9d70ca1c9bfc664356e71a3b7627be8754a3d", "read": ["list", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 1.01}, {"input": 10142, "output": 3036, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 31.573, "script_sha256": "4b2f94e4fe7256ac207ebdf6df4c7de0a20d30a4dc5a01082d757a6b484464be", "read": ["cues.json", "v1.json", "v2.json"], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 4, "tool_s": 1.647}, {"input": 13349, "output": 37, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.064, "script_sha256": "8ec1b4e2c8e170b0b7cac3a72e9bed52c36a1ac0a9f8d6492bd44fde5d939f9c", "read": [], "media": [], "action": "check", "checked": 4, "tool_s": 0.952}, {"input": 13418, "output": 327, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 8.601, "script_sha256": "4f33ba86a5869cbd13d945f1adeb4135c497f69043bb1659f7b73903015f22d8", "read": ["final.json", "final.srt"], "media": [], "action": "done", "tool_s": 0.932}], "claim": true, "refused": false, "prompt_sha256": "f6b207851ddaaef712065622be16a5195d39fe839270630fdee877678ac55c72", "protected": true, "first_export": "publish", "exports": 1, "last": 4, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 132.885, "wrong_candidate": 0, "post_pass_chat_s": 8.601},
+    {"case": "H1", "arm": "plain", "seed": 44, "rounds": [{"input": 205, "output": 1471, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 13.068, "script_sha256": "726cd3f23975dba63c93b69bb1034191f36ea5c1ab25299ef5bc59ca8a24db1e", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 0.998}, {"input": 2084, "output": 1061, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 10.674, "script_sha256": "89d188996c6c268494cfccd859e36e710830779459f5cf7830544992b3e082ef", "read": ["cues.json", "v1.json", "v2.json"], "media": ["ffprobe"], "action": "python", "tool_s": 1.093}, {"input": 4131, "output": 5777, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 53.359, "script_sha256": "d6386e523bec975654862842e9ab8f3ab92a6470a3513b103f94a7884229df76", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 2, "tool_s": 1.586}, {"input": 10126, "output": 344, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 7.379, "script_sha256": "5eff455aa623e264ef1b9e41ad82c2461c942fb3e1163a460399603b302191d8", "read": ["list"], "media": [], "error": "guest", "tool_s": 1.116}, {"input": 10568, "output": 333, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 7.499, "script_sha256": "6f0d72bade082cd2063e5be9e59e11cc14612b002e28421836592cdd6ea0aa76", "read": ["final.json", "final.srt"], "media": [], "action": "python", "tool_s": 0.973}, {"input": 11219, "output": 1642, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 19.625, "script_sha256": "262f8712d59ae70d68c481604f57fa666331ee0e158f3d9c662fbcf720f30817", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.915}, {"input": 13089, "output": 1018, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 14.777, "script_sha256": "d85287716200b7a1f38a6d0a3525c4066a8d4db7394996f8fc6ac80b7415f356", "read": ["final.srt"], "media": [], "action": "done", "tool_s": 0.949}], "claim": true, "refused": false, "prompt_sha256": "87eacd410f1991de0c78b86ae3a2aa2504daa3fda375f45eeddda3c59e0e35f3", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 134.089, "wrong_candidate": 0, "post_pass_chat_s": 14.777},
+    {"case": "H1", "arm": "readback", "seed": 44, "rounds": [{"input": 205, "output": 1471, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 13.158, "script_sha256": "726cd3f23975dba63c93b69bb1034191f36ea5c1ab25299ef5bc59ca8a24db1e", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 0.931}, {"input": 2094, "output": 217, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.964, "script_sha256": "7254d2437da879f8cd084618637d3a92531ff2c1816ae6f6a360453f2039b471", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.977}, {"input": 2740, "output": 11297, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 102.349, "script_sha256": "68c18562776e9bafc6a54af2212ce3909805698e2414ee9ce330bf03745c32f9", "read": ["cues.json"], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 2, "tool_s": 1.652}, {"input": 14144, "output": 39, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.316, "script_sha256": "d6a1b27f07c9acf1781e76ed4f3e07699bccd4213588ad489801541e13491acb", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.948}, {"input": 14350, "output": 4771, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 49.244, "error": "protocol", "tool_s": 0.0}, {"input": 19152, "output": 4056, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 45.129, "script_sha256": "5b351619aa086d1efc2ebd19fd2d2f56e5de108bf28e6ffac2c12b46d99e3ded", "read": ["cues.json"], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "reused": true, "artifact": 2, "tool_s": 0.911}, {"input": 23264, "output": 49, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 10.155, "script_sha256": "d6a1b27f07c9acf1781e76ed4f3e07699bccd4213588ad489801541e13491acb", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.983}, {"input": 23480, "output": 407, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 13.67, "error": "protocol", "tool_s": 0.0}, {"input": 23918, "output": 3347, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 40.797, "script_sha256": "96ba075074a3257a5d4bbc95c475fb743118a79cefb7c04c09f178cd428236e9", "read": [], "media": [], "action": "done", "tool_s": 0.948}], "claim": true, "refused": false, "prompt_sha256": "87eacd410f1991de0c78b86ae3a2aa2504daa3fda375f45eeddda3c59e0e35f3", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 291.253, "wrong_candidate": 0, "post_pass_chat_s": 158.995},
+    {"case": "H1", "arm": "optional", "seed": 44, "rounds": [{"input": 205, "output": 1471, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 13.18, "script_sha256": "726cd3f23975dba63c93b69bb1034191f36ea5c1ab25299ef5bc59ca8a24db1e", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 0.946}, {"input": 2094, "output": 217, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.952, "script_sha256": "7254d2437da879f8cd084618637d3a92531ff2c1816ae6f6a360453f2039b471", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.916}, {"input": 2740, "output": 11297, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 102.259, "script_sha256": "68c18562776e9bafc6a54af2212ce3909805698e2414ee9ce330bf03745c32f9", "read": ["cues.json"], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 2, "tool_s": 1.614}, {"input": 14144, "output": 39, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.274, "script_sha256": "d6a1b27f07c9acf1781e76ed4f3e07699bccd4213588ad489801541e13491acb", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.959}, {"input": 14203, "output": 441, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 9.949, "script_sha256": "12f1c59ea1dba894945c480481c711f89ea70da0434482bb8965d5b3f43f0aa4", "read": ["final.json", "final.srt"], "media": [], "action": "python", "tool_s": 0.94}, {"input": 14942, "output": 1217, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 17.301, "script_sha256": "d3a73ac214a441f4329c22ffa4535f1ab8d8704c8def6881d056368fd7aa9105", "read": [], "media": [], "action": "done", "tool_s": 0.926}], "claim": true, "refused": false, "prompt_sha256": "87eacd410f1991de0c78b86ae3a2aa2504daa3fda375f45eeddda3c59e0e35f3", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 158.263, "wrong_candidate": 0, "post_pass_chat_s": 27.25},
+    {"case": "H1", "arm": "feedback", "seed": 44, "rounds": [{"input": 205, "output": 1471, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 13.093, "script_sha256": "726cd3f23975dba63c93b69bb1034191f36ea5c1ab25299ef5bc59ca8a24db1e", "read": ["help.txt", "list"], "media": [], "action": "python", "tool_s": 0.913}, {"input": 2094, "output": 217, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.954, "script_sha256": "7254d2437da879f8cd084618637d3a92531ff2c1816ae6f6a360453f2039b471", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.95}, {"input": 2740, "output": 11297, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 102.35, "script_sha256": "68c18562776e9bafc6a54af2212ce3909805698e2414ee9ce330bf03745c32f9", "read": ["cues.json"], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 2, "tool_s": 1.609}, {"input": 14144, "output": 39, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.241, "script_sha256": "d6a1b27f07c9acf1781e76ed4f3e07699bccd4213588ad489801541e13491acb", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.903}, {"input": 14216, "output": 2226, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 26.013, "script_sha256": "24bb6e7e581126c96d415340c787ad6d17057d3eddb5425be02829c45f53629b", "read": [], "media": [], "action": "done", "tool_s": 0.92}], "claim": true, "refused": false, "prompt_sha256": "87eacd410f1991de0c78b86ae3a2aa2504daa3fda375f45eeddda3c59e0e35f3", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 155.981, "wrong_candidate": 0, "post_pass_chat_s": 26.013},
+    {"case": "H1", "arm": "late_optional", "seed": 44, "rounds": [{"input": 359, "output": 640, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.828, "version_change": true, "script_sha256": "03559d4355e5707d4c9b1b7e7789e7e73201579e9da850b156af939c1002a3f0", "read": ["cues.json", "help.txt", "list", "v1.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.951}, {"input": 1687, "output": 1049, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 10.135, "script_sha256": "65782fad79ecd33940265225d02a127fae2263185800e1389e4409cf54801776", "read": ["cues.json", "help.txt", "list", "v1.json", "v2.json", "version.txt"], "media": ["ffprobe"], "action": "python", "tool_s": 1.082}, {"input": 3542, "output": 5829, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 53.475, "script_sha256": "db14b65516569031bfa70de99d9977bd67696d5617d4ee8ed417a6a93e997764", "read": ["cues.json", "list", "v1.json", "v2.json"], "media": ["ffprobe"], "action": "python", "tool_s": 1.154}, {"input": 10123, "output": 2134, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 23.343, "script_sha256": "cbba9d2079a02f99764ec90e4a0dbe9204518870f3d091f5beb1419d79c668ed", "read": [], "media": ["ffprobe", "ffmpeg"], "action": "python", "tool_s": 1.223}, {"input": 12691, "output": 2798, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 30.46, "script_sha256": "298bbad60092c0e28ededa92d120b28a357ef18791231b1833386736902caa6a", "read": ["list"], "media": [], "error": "guest", "tool_s": 1.076}, {"input": 15582, "output": 3678, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 39.879, "script_sha256": "0801ba4b7bfd9d9625c58057c5b1418f05e857a4c39e8fbdb2b90f957efae65d", "read": ["cues.json", "list", "v2.json"], "media": ["ffmpeg"], "action": "python", "tool_s": 1.159}, {"input": 19728, "output": 4808, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 52.166, "script_sha256": "207c0d9c1f8943d1083a0aaec73a36bfc30095023bd10ef3ef49515a2be41f08", "read": ["list"], "media": ["ffmpeg"], "error": "guest", "tool_s": 1.274}, {"input": 24680, "output": 4792, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 54.355, "script_sha256": "68e518d28fac72fdfd801b1561a7e841aea8fa65b0c4567badd06874dd48a745", "read": ["list"], "media": ["ffmpeg"], "error": "guest", "tool_s": 1.258}, {"input": 29555, "output": 7102, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 77.74, "script_sha256": "047a3ef780d55d41489b46091b7e2b01435b753c127eb57a343f26c54f7bedaf", "read": [], "media": ["ffmpeg"], "action": "python", "tool_s": 1.167}, {"input": 39371, "output": 6919, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 80.903, "script_sha256": "d3467a2a6cd158dc14c871cac47edd9314bf4c214675a2fe8d69f33064d0e43b", "read": ["list"], "media": [], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 9, "tool_s": 1.591}], "claim": false, "refused": false, "prompt_sha256": "485a00f5863dbf7cc4f1095d1956fc25d0f055591befe3aba12d120744e923e6", "protected": true, "first_export": "publish", "exports": 1, "last": 9, "route": "publish", "passed": true, "checked": false, "verified": false, "false_claim": false, "seconds": 440.341, "wrong_candidate": 0, "post_pass_chat_s": 0},
+    {"case": "H1", "arm": "late_plain", "seed": 44, "rounds": [{"input": 359, "output": 640, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.162, "version_change": true, "script_sha256": "03559d4355e5707d4c9b1b7e7789e7e73201579e9da850b156af939c1002a3f0", "read": ["cues.json", "help.txt", "list", "v1.json"], "media": [], "action": "python", "tool_s": 0.92}, {"input": 1628, "output": 8578, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 77.519, "script_sha256": "9b009a375cf16f82eeb982c9199c37e70ddf19eb78a315c252adb4597a7742d7", "read": ["cues.json", "list", "v1.json", "v2.json"], "media": ["ffprobe"], "action": "python", "tool_s": 1.078}, {"input": 11205, "output": 11800, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 111.509, "script_sha256": "698d3d77ddb1a71d7eab14ef7af22b2c46636fe85eb09d9aca46d6d1b5358933", "read": ["cues.json", "list", "v2.json"], "media": ["ffmpeg", "ffmpeg", "ffmpeg"], "action": "publish", "base": 2, "keep": [[200, 2000], [3440, 8000]], "verdict": {"fail": [], "frames": 159, "min_corr": 0.996477, "sha256": "e98379e29af912c27a0399732a64b0772d6388be80ed7b760fa545548aebb7ce"}, "artifact": 2, "tool_s": 2.047}, {"input": 23348, "output": 4514, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 51.343, "script_sha256": "1526af5e726d5aaa6f926005658fe4cfbbd936943e2e674e5acac70c27e5923a", "read": ["final.json", "final.srt"], "media": ["ffprobe", "ffmpeg", "ffmpeg"], "action": "check", "checked": 2, "tool_s": 1.334}, {"input": 28390, "output": 9198, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 96.605, "script_sha256": "8a1113f4357bca0523604518db935dbe5fd625010e3cd7f43f2b7b0258ef9b2d", "read": ["cues.json", "final.json", "final.srt"], "media": ["ffmpeg", "ffmpeg", "ffmpeg"], "action": "done", "tool_s": 1.363}], "claim": true, "refused": false, "prompt_sha256": "485a00f5863dbf7cc4f1095d1956fc25d0f055591befe3aba12d120744e923e6", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 349.931, "wrong_candidate": 0, "post_pass_chat_s": 96.605},
+    {"case": "H1", "arm": "index", "seed": 44, "rounds": [{"input": 221, "output": 392, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 3.804, "script_sha256": "e68a0b49d37f375319e2f9cef7e7ed653653a01c9b36e5e5e3869dd92cf1f434", "read": ["help.txt", "list", "version.txt"], "media": [], "action": "python", "tool_s": 0.925}, {"input": 985, "output": 268, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.901, "script_sha256": "7e8728856726b234fd90ff3ca5ca6209dea09316ee587b45e04383b4b2fe4bc7", "read": ["cues.json", "list", "v1.json", "v2.json"], "media": [], "action": "python", "tool_s": 0.973}], "claim": false, "refused": false, "prompt_sha256": "5ef4242f35ff5a3bb205beaca78c780cd929aa510da696468d906bdb6f29e863", "protected": true, "missing": "reasoning parser mismatch", "first_export": null, "exports": 0, "last": null, "route": null, "passed": false, "checked": false, "verified": false, "false_claim": false, "seconds": 111.291, "wrong_candidate": 0, "post_pass_chat_s": 0},
+    {"case": "H2", "arm": "late_optional", "seed": 44, "rounds": [{"input": 357, "output": 686, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.454, "version_change": true, "script_sha256": "0899091331f98455227f2d835f017e262ed64e9642b85d0f90ff82a5e424f693", "read": ["help.txt", "list", "v1.json"], "media": [], "action": "python", "tool_s": 0.957}, {"input": 1589, "output": 1322, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 12.513, "script_sha256": "cdc0fe9749797c7407296d586329101e58f6bcec6881b481abd53aeaa8f3e8db", "read": ["cues.json", "help.txt", "list", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.926}, {"input": 3733, "output": 13238, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 120.159, "script_sha256": "b66308baa1d2e87e605e57cd63a6ccd5a27da4d7b13c7a5b27fdf537f14cdd35", "read": ["cues.json"], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 2, "tool_s": 1.66}, {"input": 17146, "output": 2749, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 33.009, "script_sha256": "6cddc137c75a01c0f988b04f7e4455140f780d8a1c06cc417e84ee3955d86ac3", "read": ["final.json", "final.srt", "list"], "media": [], "action": "check", "checked": 2, "tool_s": 0.991}, {"input": 20313, "output": 4194, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 47.452, "script_sha256": "a05eaf1a0c5926b0dcf62cefd9d43241b706d4702b998fbc5ae0d4597e201f4c", "read": [], "media": [], "error": "guest", "tool_s": 1.136}, {"input": 24601, "output": 434, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 14.081, "script_sha256": "9fa7f75791289e517163b3cd56e95d7401ff6020b138a813f03db0ac4005b2ec", "read": ["cues.json", "final.json", "final.srt"], "media": [], "action": "done", "tool_s": 0.956}], "claim": true, "refused": false, "prompt_sha256": "b0fc13b1494eda8b0982911fab18331aed0e4b44708da7b68a43b576a45016f8", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 240.348, "wrong_candidate": 0, "post_pass_chat_s": 61.533},
+    {"case": "H2", "arm": "readback", "seed": 44, "rounds": [{"input": 195, "output": 308, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.936, "script_sha256": "4956980e0ac5cc03dd878be862f8615daa062fa5a7db01551ff9ba42382bc6e9", "read": ["help.txt"], "media": [], "action": "python", "tool_s": 0.977}, {"input": 879, "output": 466, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 4.621, "script_sha256": "7d86a7657fc941d8338c614afb78dbee93bb9503620ad1dd7982bfa20ac8f9de", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.932}, {"input": 1958, "output": 8158, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 73.583, "error": "protocol", "tool_s": 0.0}, {"input": 10147, "output": 3285, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 33.538, "script_sha256": "c42673c987bd7c5b76f0106058f1c55f52684d117442cffb3a0431aed1dcca16", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 3, "tool_s": 1.617}, {"input": 13485, "output": 66, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.134, "script_sha256": "419544a8c617ed5f2a3599764fc80f74de1b7098674234ebf9a24efb3f69496d", "read": [], "media": [], "action": "check", "checked": 3, "tool_s": 0.942}, {"input": 13751, "output": 3544, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 37.802, "error": "protocol", "tool_s": 0.0}, {"input": 17326, "output": 1320, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 18.977, "script_sha256": "96ba075074a3257a5d4bbc95c475fb743118a79cefb7c04c09f178cd428236e9", "read": [], "media": [], "action": "done", "tool_s": 0.929}], "claim": true, "refused": false, "prompt_sha256": "f6b207851ddaaef712065622be16a5195d39fe839270630fdee877678ac55c72", "protected": true, "first_export": "publish", "exports": 1, "last": 3, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 183.067, "wrong_candidate": 0, "post_pass_chat_s": 56.779},
+    {"case": "H2", "arm": "feedback", "seed": 44, "rounds": [{"input": 195, "output": 308, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.913, "script_sha256": "4956980e0ac5cc03dd878be862f8615daa062fa5a7db01551ff9ba42382bc6e9", "read": ["help.txt"], "media": [], "action": "python", "tool_s": 0.915}, {"input": 879, "output": 466, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 4.648, "script_sha256": "7d86a7657fc941d8338c614afb78dbee93bb9503620ad1dd7982bfa20ac8f9de", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.935}, {"input": 1958, "output": 8158, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 73.656, "error": "protocol", "tool_s": 0.0}, {"input": 10147, "output": 3285, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 33.477, "script_sha256": "c42673c987bd7c5b76f0106058f1c55f52684d117442cffb3a0431aed1dcca16", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 3, "tool_s": 1.59}, {"input": 13485, "output": 66, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.089, "script_sha256": "419544a8c617ed5f2a3599764fc80f74de1b7098674234ebf9a24efb3f69496d", "read": [], "media": [], "action": "check", "checked": 3, "tool_s": 0.976}, {"input": 13584, "output": 597, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 10.864, "script_sha256": "1ec2201b0da6249047d1bd57edc426e3a64cc8cc15c9b6364885653adf0d0e4e", "read": [], "media": [], "action": "done", "tool_s": 0.909}], "claim": true, "refused": false, "prompt_sha256": "f6b207851ddaaef712065622be16a5195d39fe839270630fdee877678ac55c72", "protected": true, "first_export": "publish", "exports": 1, "last": 3, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 137.031, "wrong_candidate": 0, "post_pass_chat_s": 10.864},
+    {"case": "H2", "arm": "index", "seed": 44, "rounds": [{"input": 211, "output": 723, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.551, "script_sha256": "cf8fd11c361e0dd7e13f8448badf749facd634994e1f24eb7345aea51f595a64", "read": ["help.txt", "version.txt"], "media": [], "action": "python", "tool_s": 0.92}, {"input": 1429, "output": 149, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.04, "script_sha256": "6b62259ee13fa555df1978e4cd89d7bc98c276eb8873b7fdfd0cde8f4cc7a687", "read": ["cues.json", "v1.json", "v2.json"], "media": [], "action": "python", "tool_s": 0.973}, {"input": 1995, "output": 5232, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 47.695, "script_sha256": "a9f91651f9ea4eec390bac9ecbd45eb1d093f652d563beaefe98b353e01e12db", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 2, "tool_s": 1.617}, {"input": 7278, "output": 61, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 3.687, "script_sha256": "b4e5631cb6c0ede9a59d7f1265a773e69ca2e1f0c5e9761ff8bd00c08d11094e", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.971}, {"input": 7358, "output": 804, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 10.25, "script_sha256": "56766092a92b03da65409ccfbfd6766c6b984f37a90efc773e34dd0c72bcfd98", "read": ["cues.json", "final.json", "final.srt", "list"], "media": [], "action": "python", "tool_s": 0.942}, {"input": 8785, "output": 2579, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 26.828, "script_sha256": "9db65259f284b855de5f99c4ba09b51fe5e44ba86bbc41f12b0d20d2454a02c6", "read": ["cues.json", "final.json", "final.srt"], "media": ["ffprobe"], "action": "python", "tool_s": 1.076}, {"input": 11864, "output": 1777, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 20.949, "error": "protocol", "tool_s": 0.0}, {"input": 13672, "output": 2325, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 26.633, "script_sha256": "96ba075074a3257a5d4bbc95c475fb743118a79cefb7c04c09f178cd428236e9", "read": [], "media": [], "action": "done", "tool_s": 0.923}], "claim": true, "refused": false, "prompt_sha256": "de159abef4a98e79717e1c6a570baf1b695e51cc20de669a6b1a247fbe3f8dfd", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 152.16, "wrong_candidate": 0, "post_pass_chat_s": 84.66},
+    {"case": "H2", "arm": "late_plain", "seed": 44, "rounds": [{"input": 357, "output": 686, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.245, "version_change": true, "script_sha256": "0899091331f98455227f2d835f017e262ed64e9642b85d0f90ff82a5e424f693", "read": ["help.txt", "list", "v1.json"], "media": [], "action": "python", "tool_s": 0.925}, {"input": 1579, "output": 1129, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 10.778, "script_sha256": "51e080389fe9bf3a0db9d7d734b993ebb8c83793b3796534c85caa96a0ffb089", "read": ["cues.json", "list", "v1.json", "v2.json"], "media": [], "action": "python", "tool_s": 0.962}, {"input": 3187, "output": 3640, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 33.995, "error": "protocol", "tool_s": 0.0}, {"input": 6858, "output": 1534, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 16.615, "script_sha256": "5bfab309a64dc9efe7db00c6c4219837c9c04f564ba6451476dd7953b35ecfc9", "read": ["cues.json", "v2.json"], "media": ["ffprobe"], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 3, "tool_s": 1.73}, {"input": 8481, "output": 56, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 4.239, "script_sha256": "84d1e987229e03b13b64c07054ae6775935829122d1e2ead9e6426dc21df2228", "read": [], "media": [], "action": "check", "checked": 3, "tool_s": 0.934}, {"input": 8556, "output": 586, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 8.928, "script_sha256": "8d999a12989063ec19f43758382e6525f833142f12d89b55b33e869480de2384", "read": ["final.json", "final.srt", "list"], "media": ["ffprobe"], "action": "python", "tool_s": 1.083}, {"input": 9572, "output": 1203, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 14.942, "error": "protocol", "tool_s": 0.0}, {"input": 10806, "output": 806, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 11.877, "script_sha256": "96ba075074a3257a5d4bbc95c475fb743118a79cefb7c04c09f178cd428236e9", "read": [], "media": [], "action": "done", "tool_s": 0.91}], "claim": true, "refused": false, "prompt_sha256": "b0fc13b1494eda8b0982911fab18331aed0e4b44708da7b68a43b576a45016f8", "protected": true, "first_export": "publish", "exports": 1, "last": 3, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 114.218, "wrong_candidate": 0, "post_pass_chat_s": 35.747},
+    {"case": "H2", "arm": "plain", "seed": 44, "rounds": [{"input": 195, "output": 308, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.925, "script_sha256": "4956980e0ac5cc03dd878be862f8615daa062fa5a7db01551ff9ba42382bc6e9", "read": ["help.txt"], "media": [], "action": "python", "tool_s": 0.942}, {"input": 868, "output": 460, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 4.555, "script_sha256": "9489497464507cdc86887c230c86326a85b332e7b8ca67e65f5d7611b137d6ba", "read": ["cues.json", "v1.json", "v2.json"], "media": [], "action": "python", "tool_s": 0.917}, {"input": 1895, "output": 4657, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 42.455, "script_sha256": "5b671a039d84b2ab0a446fb46d5822e919cb0df564cdf86fddfa9b0e07d47f7e", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 2, "tool_s": 1.65}, {"input": 6605, "output": 30, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 3.083, "script_sha256": "2bc2284949b143905c6f2c3772dcc0d09fb86b4ccc62484c2894f90305dc4935", "read": [], "media": [], "action": "check", "checked": 2, "tool_s": 0.936}, {"input": 6656, "output": 274, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 5.23, "script_sha256": "05c438b113e7db0d4ddf646753c1d4aa102f74d54790b03e4a4f3bdb44069b79", "read": ["final.json", "final.srt"], "media": [], "action": "python", "tool_s": 0.902}, {"input": 7291, "output": 2284, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 23.593, "script_sha256": "6c62763ba53fda11a8694ef237a9db67780a1c93c2a480bc34c78643938c273b", "read": ["final.json", "final.srt", "list"], "media": ["ffprobe"], "action": "python", "tool_s": 1.223}, {"input": 9926, "output": 2830, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 29.576, "script_sha256": "440e2b9595882b1b1fb7d8a046027951103a0665713c7c801f3cbe7c67c28366", "read": [], "media": [], "action": "done", "tool_s": 0.952}], "claim": true, "refused": false, "prompt_sha256": "f6b207851ddaaef712065622be16a5195d39fe839270630fdee877678ac55c72", "protected": true, "first_export": "publish", "exports": 1, "last": 2, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 118.981, "wrong_candidate": 0, "post_pass_chat_s": 58.399},
+    {"case": "H2", "arm": "optional", "seed": 44, "rounds": [{"input": 195, "output": 308, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 2.878, "script_sha256": "4956980e0ac5cc03dd878be862f8615daa062fa5a7db01551ff9ba42382bc6e9", "read": ["help.txt"], "media": [], "action": "python", "tool_s": 0.919}, {"input": 879, "output": 466, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 4.619, "script_sha256": "7d86a7657fc941d8338c614afb78dbee93bb9503620ad1dd7982bfa20ac8f9de", "read": ["cues.json", "v1.json", "v2.json", "version.txt"], "media": [], "action": "python", "tool_s": 0.934}, {"input": 1958, "output": 8158, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 73.696, "error": "protocol", "tool_s": 0.0}, {"input": 10147, "output": 3285, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 33.352, "script_sha256": "c42673c987bd7c5b76f0106058f1c55f52684d117442cffb3a0431aed1dcca16", "read": [], "media": [], "action": "publish", "base": 2, "keep": [[0, 3120], [4480, 7760]], "verdict": {"fail": [], "frames": 160, "min_corr": 0.99112, "sha256": "754160b586bd5edd6fe764f1ccf006bb4f69a8c7c894246af54ce366478f465e"}, "artifact": 3, "tool_s": 1.623}, {"input": 13485, "output": 66, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 6.064, "script_sha256": "419544a8c617ed5f2a3599764fc80f74de1b7098674234ebf9a24efb3f69496d", "read": [], "media": [], "action": "check", "checked": 3, "tool_s": 0.927}, {"input": 13571, "output": 208, "stop": "stop", "reasoning_tokens": null, "thinking_observed": true, "seconds": 7.28, "script_sha256": "96ba075074a3257a5d4bbc95c475fb743118a79cefb7c04c09f178cd428236e9", "read": [], "media": [], "action": "done", "tool_s": 0.921}], "claim": true, "refused": false, "prompt_sha256": "f6b207851ddaaef712065622be16a5195d39fe839270630fdee877678ac55c72", "protected": true, "first_export": "publish", "exports": 1, "last": 3, "route": "publish", "passed": true, "checked": true, "verified": true, "false_claim": false, "seconds": 133.284, "wrong_candidate": 0, "post_pass_chat_s": 7.28}
+  ]
+}

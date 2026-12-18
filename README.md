@@ -1,8 +1,8 @@
 # <img src="assets/brand/OVM-Flow-Smooth-v2.svg" width="320" alt="OpenVideoMaker">
 
-[Qwen4 实测报告](QWEN4-RESULTS.md) · [逐轮数据](qwen4-evidence.json) · [复测约定](QWEN4.md) · [首轮结果](RESULTS.md)
+[人工改版交接结果](HANDOFF-RESULTS.md) · [42 次逐轮数据](handoff-evidence.json) · [隔离运行与复现](HANDOFF-RUN.md) · [Qwen4 菜单复测](QWEN4-RESULTS.md) · [首轮结果](RESULTS.md)
 
-本机 Qwen4 Thinking 在限定菜单中交付了 21/21 份合格口播，11 次检查后明确确认。字幕定位的六对普通脚本和可选 OVM 全部打平。继续暂停扩建平台，下一步验证[人工修改后的版本交接](NEXT.md)。
+本机 Qwen4 Thinking 在两道人工改版合成题中使用隔离 Python 和媒体工具，42 次预定尝试中交付 40 份合格成片和工程，36 次检查并确认，1 次脚本失败未交付，1 次解析缺测。全部提交都走普通文件路径。继续暂停扩建平台，保留基版保护、重复请求复用和独立验收。[题目与判分](NEXT.md)。
 
 本地实验，检验两件事。剪掉口播开头后，能否只恢复一个字并交回可改工程？人选定背景、手调切点后，脚本能否只替换一句旁白？
 

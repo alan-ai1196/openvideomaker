@@ -1,3 +1,0 @@
-funasr>=1.2.6
-torch>=2.2
-torchaudio>=2.2
